@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Job Apply Photo & Signature Maker | ছবি ও সিগনেচার মেকার</title>
+<meta name="description" content="Free tool to make passport size photo (custom size, DPI, KB, background colour) and scanned signature (custom KB range) in JPG for online job application forms." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #f4f6fb;
+    --card: #ffffff;
+    --ink: #1d2340;
+    --muted: #6b7290;
+    --primary: #4f46e5;
+    --primary-2: #7c3aed;
+    --accent: #06b6d4;
+    --ok: #16a34a;
+    --bad: #dc2626;
+    --border: #e4e7f2;
+    --radius: 18px;
+    --shadow: 0 10px 30px rgba(31, 41, 90, .08);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Poppins", "Hind Siliguri", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  .bn { font-family: "Hind Siliguri", "Poppins", sans-serif; }
+
+  /* ---------- Header ---------- */
+  header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 55%, var(--accent) 120%);
+    color: #fff;
+    padding: 46px 20px 110px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::after {
+    content: "";
+    position: absolute; inset: auto -10% -60px -10%;
+    height: 120px; background: var(--bg);
+    border-radius: 50% 50% 0 0;
+  }
+  header .badge {
+    display: inline-block; padding: 6px 14px; border-radius: 999px;
+    background: rgba(255,255,255,.18); font-size: 13px; letter-spacing: .3px;
+  }
+  header h1 { margin: 14px 0 6px; font-size: clamp(26px, 4vw, 40px); font-weight: 700; }
+  header p { margin: 0 auto; max-width: 680px; opacity: .92; font-size: 15px; }
+
+  main {
+    max-width: 1200px; margin: -80px auto 40px; padding: 0 18px;
+    position: relative; z-index: 2;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; align-items: start; }
+
+  /* ---------- Card ---------- */
+  .card {
+    background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
+    border: 1px solid var(--border); overflow: hidden; display: flex; flex-direction: column;
+  }
+  .card-head {
+    padding: 20px 22px; display: flex; gap: 14px; align-items: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .icon {
+    width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center;
+    color: #fff; font-size: 22px; flex-shrink: 0;
+    background: linear-gradient(135deg, var(--primary), var(--primary-2));
+  }
+  .icon.sign { background: linear-gradient(135deg, #0ea5e9, #06b6d4); }
+  .card-head h2 { margin: 0; font-size: 19px; }
+  .card-head small { color: var(--muted); }
+  .card-body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 18px; flex: 1; }
+
+  .rules {
+    background: #f7f7ff; border: 1px dashed #c9c6ff; border-radius: 14px;
+    padding: 14px 16px; font-size: 13.5px;
+  }
+  .card.signature .rules { background: #f0fbff; border-color: #a5e3f5; }
+  .rules b { display: block; margin-bottom: 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .5px; color: var(--primary); }
+  .card.signature .rules b { color: #0891b2; }
+  .rules ol { margin: 0; padding-left: 18px; }
+  .rules li { margin: 3px 0; }
+
+  /* ---------- Settings ---------- */
+  .settings {
+    border: 1px solid var(--border); border-radius: 14px; background: #fcfcff;
+  }
+  .settings summary {
+    cursor: pointer; padding: 12px 16px; font-weight: 600; font-size: 14px; list-style: none;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .settings summary::-webkit-details-marker { display: none; }
+  .settings summary::after { content: "▾"; color: var(--muted); transition: .2s; }
+  .settings[open] summary::after { transform: rotate(180deg); }
+  .settings .inner { padding: 4px 16px 16px; display: grid; gap: 14px; }
+  .sgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+  .sgrid label { display: grid; gap: 4px; font-size: 12.5px; color: var(--muted); font-weight: 500; }
+  .sgrid input {
+    font: inherit; font-size: 14px; color: var(--ink); padding: 9px 10px; border-radius: 10px;
+    border: 1px solid #d6daea; background: #fff; width: 100%;
+  }
+  .sgrid input:focus { outline: 2px solid #c7c4ff; border-color: var(--primary); }
+  .card.signature .sgrid input:focus { outline-color: #a5e3f5; border-color: #0891b2; }
+  .sub { font-size: 12.5px; color: var(--muted); font-weight: 500; margin-bottom: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    border: 1px solid #d6daea; background: #fff; border-radius: 999px; padding: 6px 12px; font: inherit;
+    font-size: 12.5px; cursor: pointer; transition: .15s;
+  }
+  .chip:hover { border-color: var(--primary); }
+  .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .swatches { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .sw {
+    width: 34px; height: 34px; border-radius: 50%; border: 2px solid #d6daea; cursor: pointer; padding: 0;
+    box-shadow: inset 0 0 0 2px #fff; transition: .15s;
+  }
+  .sw.active { border-color: var(--primary); transform: scale(1.1); }
+  .colorpick { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); }
+  .colorpick input { width: 38px; height: 34px; border: 1px solid #d6daea; border-radius: 8px; padding: 2px; background: #fff; cursor: pointer; }
+  .pxinfo { font-size: 12.5px; background: #eef0ff; color: var(--primary); padding: 8px 12px; border-radius: 10px; }
+  .card.signature .pxinfo { background: #e0f7fd; color: #0e7490; }
+
+  /* ---------- Drop zone ---------- */
+  .drop {
+    border: 2px dashed #c7cbe0; border-radius: 16px; padding: 30px 16px;
+    text-align: center; cursor: pointer; transition: .2s; background: #fbfbfe;
+  }
+  .drop:hover, .drop.drag { border-color: var(--primary); background: #f3f2ff; }
+  .drop .big { font-size: 38px; }
+  .drop p { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+  .drop strong { color: var(--primary); }
+  input[type=file] { display: none; }
+
+  /* ---------- Editor ---------- */
+  .editor { display: none; flex-direction: column; gap: 16px; }
+  .editor.show { display: flex; }
+  .stage-wrap {
+    background:
+      linear-gradient(45deg, #eef0f7 25%, transparent 25%) 0 0/16px 16px,
+      linear-gradient(-45deg, #eef0f7 25%, transparent 25%) 0 0/16px 16px,
+      linear-gradient(45deg, transparent 75%, #eef0f7 75%) 0 0/16px 16px,
+      linear-gradient(-45deg, transparent 75%, #eef0f7 75%) 0 0/16px 16px;
+    border-radius: 14px; padding: 18px; display: grid; place-items: center;
+    border: 1px solid var(--border);
+  }
+  .stage {
+    position: relative; box-shadow: 0 6px 18px rgba(0,0,0,.18);
+    touch-action: none; cursor: grab; line-height: 0; max-width: 100%;
+  }
+  .stage:active { cursor: grabbing; }
+  .stage canvas { display: block; width: 100%; height: auto; }
+  .guide { position: absolute; inset: 0; pointer-events: none; }
+  .guide .oval {
+    position: absolute; left: 22%; right: 22%; top: 10%; height: 58%;
+    border: 2px dashed rgba(79,70,229,.7); border-radius: 50%;
+  }
+  .hint { text-align: center; font-size: 12.5px; color: var(--muted); margin-top: -6px; }
+
+  .controls { display: grid; gap: 12px; }
+  .ctrl { display: grid; grid-template-columns: 110px 1fr 44px; align-items: center; gap: 10px; font-size: 13.5px; }
+  .ctrl span.val { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+  input[type=range] { width: 100%; accent-color: var(--primary); }
+  .card.signature input[type=range] { accent-color: #0891b2; }
+
+  .toggle { display: flex; align-items: center; gap: 10px; font-size: 13.5px; cursor: pointer; user-select: none; }
+  .toggle input { width: 18px; height: 18px; accent-color: var(--primary); }
+
+  .row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn {
+    border: 0; border-radius: 12px; padding: 11px 16px; font: inherit; font-size: 14px; font-weight: 500;
+    cursor: pointer; transition: .15s; display: inline-flex; align-items: center; gap: 8px; justify-content: center;
+  }
+  .btn.ghost { background: #eef0f8; color: var(--ink); }
+  .btn.ghost:hover { background: #e2e5f3; }
+  .btn.primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-2)); color: #fff; flex: 1;
+    box-shadow: 0 8px 18px rgba(79,70,229,.3);
+  }
+  .card.signature .btn.primary { background: linear-gradient(135deg, #0284c7, #06b6d4); box-shadow: 0 8px 18px rgba(6,182,212,.3); }
+  .btn.primary:hover { transform: translateY(-1px); }
+  .btn.success { background: var(--ok); color: #fff; flex: 1; box-shadow: 0 8px 18px rgba(22,163,74,.28); text-decoration: none; }
+  .btn:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+
+  /* ---------- Result ---------- */
+  .result {
+    display: none; border: 1px solid #bbf7d0; background: #f0fdf4; border-radius: 16px; padding: 16px;
+    gap: 16px; align-items: flex-start;
+  }
+  .result.show { display: flex; flex-wrap: wrap; }
+  .result.fail { border-color: #fecaca; background: #fef2f2; }
+  .result.fail h3 { color: #991b1b; }
+  .result img { border: 1px solid #d1d5db; background: #fff; max-height: 170px; max-width: 100%; }
+  .result .info { flex: 1; min-width: 190px; }
+  .result h3 { margin: 0 0 8px; font-size: 15px; color: #166534; }
+  .checks { list-style: none; margin: 0 0 12px; padding: 0; font-size: 13px; }
+  .checks li { padding: 3px 0; display: flex; gap: 8px; }
+  .checks li.ok::before { content: "✔"; color: var(--ok); font-weight: 700; }
+  .checks li.no::before { content: "✖"; color: var(--bad); font-weight: 700; }
+
+  .warn {
+    display: none; font-size: 13px; background: #fff7ed; color: #9a3412; border: 1px solid #fed7aa;
+    padding: 10px 12px; border-radius: 12px;
+  }
+  .warn.show { display: block; }
+  .err {
+    display: none; font-size: 13px; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca;
+    padding: 10px 12px; border-radius: 12px;
+  }
+  .err.show { display: block; }
+
+  /* ---------- Steps / footer ---------- */
+  .steps {
+    margin-top: 28px; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
+    border: 1px solid var(--border); padding: 22px;
+  }
+  .steps h2 { margin: 0 0 14px; font-size: 18px; }
+  .steps .list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  .step { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; }
+  .step .n {
+    width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; flex-shrink: 0;
+    background: #eef0ff; color: var(--primary); font-weight: 600;
+  }
+  .step small { color: var(--muted); display: block; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 10px 20px 30px; }
+  .privacy { display: inline-flex; gap: 8px; align-items: center; background: #ecfdf5; color: #047857; padding: 8px 14px; border-radius: 999px; font-size: 13px; margin-top: 16px; }
+
+  /* ---------- Tabs ---------- */
+  .tabs {
+    display: flex; gap: 6px; background: var(--card); padding: 6px; border-radius: 16px;
+    box-shadow: var(--shadow); border: 1px solid var(--border); margin: 0 auto 22px; max-width: 560px;
+  }
+  .tab {
+    flex: 1; border: 0; background: transparent; font: inherit; font-size: 14.5px; font-weight: 600;
+    padding: 12px 10px; border-radius: 12px; cursor: pointer; color: var(--muted); transition: .2s;
+  }
+  .tab:hover { color: var(--ink); background: #f3f4fb; }
+  .tab.active { background: linear-gradient(135deg, var(--primary), var(--primary-2)); color: #fff; box-shadow: 0 6px 16px rgba(79,70,229,.3); }
+  .tab .count { display: inline-block; background: #ef4444; color: #fff; font-size: 11px; border-radius: 999px; padding: 1px 7px; margin-left: 6px; vertical-align: 2px; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; animation: fade .25s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+  /* ---------- Jobs ---------- */
+  .jobs-top {
+    background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border);
+    padding: 18px 20px; display: grid; gap: 14px; margin-bottom: 20px;
+  }
+  .jobs-top h2 { margin: 0; font-size: 19px; }
+  .jobs-top .note { font-size: 12.5px; color: #92400e; background: #fffbeb; border: 1px solid #fde68a; padding: 8px 12px; border-radius: 10px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .filters .chips { flex: 1; }
+  .search {
+    font: inherit; font-size: 14px; padding: 10px 14px; border-radius: 12px; border: 1px solid #d6daea; min-width: 220px; flex: 1;
+  }
+  .search:focus { outline: 2px solid #c7c4ff; border-color: var(--primary); }
+  .stats { display: flex; gap: 10px; flex-wrap: wrap; }
+  .stat { background: #f6f7fd; border-radius: 12px; padding: 8px 14px; font-size: 12.5px; color: var(--muted); }
+  .stat b { color: var(--ink); font-size: 16px; margin-right: 4px; }
+
+  .jobs { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+  .job {
+    background: var(--card); border-radius: 16px; border: 1px solid var(--border); box-shadow: var(--shadow);
+    padding: 18px; display: flex; flex-direction: column; gap: 12px; position: relative; overflow: hidden;
+  }
+  .job::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: #cbd5e1; }
+  .job.open::before { background: var(--ok); }
+  .job.soon::before { background: #f59e0b; }
+  .job.upcoming::before { background: #8b5cf6; }
+  .job.exam::before { background: #0ea5e9; }
+  .job-head { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+  .org { font-size: 11.5px; font-weight: 700; letter-spacing: .5px; padding: 4px 9px; border-radius: 8px; background: #eef0ff; color: var(--primary); white-space: nowrap; }
+  .org.ssc { background: #e0f2fe; color: #0369a1; }
+  .job h3 { margin: 0; font-size: 16px; line-height: 1.35; }
+  .pill { font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+  .pill.open { background: #dcfce7; color: #166534; }
+  .pill.soon { background: #fef3c7; color: #92400e; }
+  .pill.upcoming { background: #ede9fe; color: #5b21b6; }
+  .pill.exam { background: #e0f2fe; color: #075985; }
+  .pill.closed { background: #f1f5f9; color: #475569; }
+  .meta { display: grid; gap: 6px; font-size: 13px; }
+  .meta div { display: flex; gap: 8px; }
+  .meta span:first-child { width: 22px; flex-shrink: 0; text-align: center; }
+  .desc { font-size: 12.5px; color: var(--muted); margin: 0; }
+  .days { font-size: 12.5px; font-weight: 600; color: var(--ok); }
+  .days.urgent { color: var(--bad); }
+  .job .row { margin-top: auto; }
+  .job .btn { padding: 9px 12px; font-size: 13px; flex: 1; text-decoration: none; }
+  .btn.outline { background: #fff; border: 1.5px solid var(--primary); color: var(--primary); }
+  .btn.outline:hover { background: #f3f2ff; }
+  .empty { text-align: center; color: var(--muted); padding: 40px; grid-column: 1 / -1; }
+
+  .sites { margin-top: 26px; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border); padding: 20px; }
+  .sites h2 { margin: 0 0 14px; font-size: 18px; }
+  .site-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+  .site {
+    display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border);
+    text-decoration: none; color: var(--ink); transition: .15s; background: #fcfcff;
+  }
+  .site:hover { border-color: var(--primary); transform: translateY(-2px); }
+  .site .ab { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; font-size: 11px; font-weight: 700; color: #fff; background: linear-gradient(135deg, var(--primary), var(--primary-2)); flex-shrink: 0; }
+  .site .ab.ssc { background: linear-gradient(135deg, #0284c7, #06b6d4); }
+  .site small { display: block; color: var(--muted); font-size: 12px; }
+
+  /* ---------- Live news ---------- */
+  .news { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border); padding: 18px 20px; margin-bottom: 20px; }
+  .news-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+  .news-head h2 { margin: 0; font-size: 18px; display: flex; align-items: center; gap: 10px; }
+  .news-head small { color: var(--muted); font-size: 12px; }
+  .live { font-size: 11px; background: #ef4444; color: #fff; padding: 2px 8px; border-radius: 6px; letter-spacing: .5px; position: relative; padding-left: 18px; }
+  .live::before { content: ""; position: absolute; left: 7px; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: #fff; animation: blink 1.2s infinite; }
+  @keyframes blink { 50% { opacity: .2; } }
+  .news-list { display: grid; gap: 2px; max-height: 420px; overflow: auto; }
+  .news-item { display: flex; gap: 12px; align-items: flex-start; padding: 10px 8px; border-radius: 10px; text-decoration: none; color: var(--ink); }
+  .news-item:hover { background: #f6f7fd; }
+  .news-item .tag { font-size: 10.5px; font-weight: 700; padding: 3px 7px; border-radius: 6px; background: #eef0ff; color: var(--primary); flex-shrink: 0; margin-top: 2px; }
+  .news-item .tag.ssc { background: #e0f2fe; color: #0369a1; }
+  .news-item .t { font-size: 13.5px; line-height: 1.4; }
+  .news-item .s { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+  .news-item .new { color: #dc2626; font-weight: 700; font-size: 10.5px; margin-left: 6px; }
+  .skeleton { height: 46px; border-radius: 10px; background: linear-gradient(90deg, #f1f3f9 25%, #e6e9f3 50%, #f1f3f9 75%); background-size: 200% 100%; animation: sk 1.2s infinite; margin: 4px 0; }
+  @keyframes sk { to { background-position: -200% 0; } }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="badge">🎓 For Online Job / Exam Application Forms</span>
+  <h1>Job Apply Helper</h1>
+  <p>Make your photo &amp; signature in the exact size your form asks for, and see upcoming West Bengal &amp; SSC jobs — all in one place.</p>
+  <p class="bn" style="margin-top:6px">ছবি ও সিগনেচার সঠিক সাইজে বানান, আর পশ্চিমবঙ্গ ও SSC-র আসন্ন চাকরির খবর দেখুন — এক জায়গায়।</p>
+  <div class="privacy">🔒 100% private — your images never leave your device</div>
+</header>
+
+<main>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="tools" role="tab">📷 Photo &amp; Signature</button>
+    <button class="tab" data-tab="jobs" role="tab">📢 Upcoming Jobs <span class="count" data-open-count hidden></span></button>
+  </nav>
+
+  <div class="tab-panel active" id="tab-tools">
+  <div class="grid">
+
+    <!-- ================= PHOTO ================= -->
+    <section class="card photo" id="photoCard">
+      <div class="card-head">
+        <div class="icon">📷</div>
+        <div>
+          <h2>Passport Size Photograph</h2>
+          <small class="bn" data-subtitle></small>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="rules">
+          <b>Instruction to upload Photograph</b>
+          <ol data-rules></ol>
+        </div>
+
+        <details class="settings" open>
+          <summary>⚙️ Photo Settings <span class="bn" style="color:var(--muted);font-weight:500;margin-left:6px;margin-right:auto">· নিজের মতো বদলান</span></summary>
+          <div class="inner">
+            <div>
+              <div class="sub">Quick size presets</div>
+              <div class="chips" data-presets>
+                <button class="chip" data-w="3.5" data-h="4.5">3.5 × 4.5 cm</button>
+                <button class="chip" data-w="3" data-h="4">3 × 4 cm</button>
+                <button class="chip" data-w="2.5" data-h="3.5">2.5 × 3.5 cm</button>
+                <button class="chip" data-w="5.08" data-h="5.08">2 × 2 inch</button>
+                <button class="chip" data-w="3.5" data-h="3.5">3.5 × 3.5 cm</button>
+              </div>
+            </div>
+            <div class="sgrid">
+              <label>Width (cm)<input type="number" step="0.01" min="0.5" max="30" data-s="wCm" /></label>
+              <label>Height (cm)<input type="number" step="0.01" min="0.5" max="30" data-s="hCm" /></label>
+              <label>DPI<input type="number" step="1" min="50" max="1200" data-s="dpi" /></label>
+              <label>Min size (KB)<input type="number" step="1" min="0" data-s="minKB" /></label>
+              <label>Max size (KB)<input type="number" step="1" min="0" placeholder="No limit" data-s="maxKB" /></label>
+            </div>
+            <div>
+              <div class="sub">Background colour <span class="bn">(ব্যাকগ্রাউন্ড কালার)</span></div>
+              <div class="swatches" data-swatches>
+                <button class="sw" title="White" data-c="#ffffff" style="background:#ffffff"></button>
+                <button class="sw" title="Off-white" data-c="#f3f4f6" style="background:#f3f4f6"></button>
+                <button class="sw" title="Light blue" data-c="#cfe3f7" style="background:#cfe3f7"></button>
+                <button class="sw" title="Sky blue" data-c="#8ec5ff" style="background:#8ec5ff"></button>
+                <button class="sw" title="Blue" data-c="#2563eb" style="background:#2563eb"></button>
+                <button class="sw" title="Red" data-c="#dc2626" style="background:#dc2626"></button>
+                <button class="sw" title="Light grey" data-c="#d1d5db" style="background:#d1d5db"></button>
+                <label class="colorpick">Custom <input type="color" data-s="bg" /></label>
+              </div>
+            </div>
+            <div class="pxinfo" data-pxinfo></div>
+          </div>
+        </details>
+        <div class="err" data-err></div>
+
+        <label class="drop" data-drop>
+          <div class="big">⬆️</div>
+          <div><strong>Click to upload</strong> or drag &amp; drop your photo</div>
+          <p class="bn">যেকোনো ছবি দিন (JPG / PNG / WEBP) — আমরা ঠিক করে দেবো</p>
+          <input type="file" accept="image/*" data-file />
+        </label>
+
+        <div class="editor" data-editor>
+          <div class="warn" data-warn></div>
+          <div class="stage-wrap">
+            <div class="stage" data-stage>
+              <canvas data-canvas></canvas>
+              <div class="guide"><div class="oval"></div></div>
+            </div>
+          </div>
+          <div class="hint">✋ Drag to move · Scroll / slider to zoom · Keep face inside the oval</div>
+
+          <div class="controls">
+            <div class="ctrl"><label>Zoom</label><input type="range" min="0.5" max="4" step="0.01" data-k="zoom" /><span class="val"></span></div>
+            <div class="ctrl"><label>Brightness</label><input type="range" min="50" max="160" step="1" data-k="brightness" /><span class="val"></span></div>
+            <div class="ctrl"><label>Contrast</label><input type="range" min="50" max="160" step="1" data-k="contrast" /><span class="val"></span></div>
+            <label class="toggle"><input type="checkbox" data-k="replaceBg" /> Replace background with selected colour <span class="bn" style="color:var(--muted)">(ব্যাকগ্রাউন্ড বদলান)</span></label>
+            <div class="ctrl"><label>BG strength</label><input type="range" min="5" max="140" step="1" data-k="tol" /><span class="val"></span></div>
+          </div>
+
+          <div class="row">
+            <button class="btn ghost" data-act="rotL">⟲ Rotate</button>
+            <button class="btn ghost" data-act="rotR">⟳ Rotate</button>
+            <button class="btn ghost" data-act="reset">↺ Reset</button>
+            <button class="btn ghost" data-act="change">🖼 Change</button>
+          </div>
+          <button class="btn primary" data-act="make"></button>
+
+          <div class="result" data-result>
+            <img data-out alt="Final photo" />
+            <div class="info">
+              <h3 data-rtitle></h3>
+              <ul class="checks" data-checks></ul>
+              <a class="btn success" data-download>⬇ Download Photo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SIGNATURE ================= -->
+    <section class="card signature" id="signCard">
+      <div class="card-head">
+        <div class="icon sign">✍️</div>
+        <div>
+          <h2>Scanned Signature</h2>
+          <small class="bn" data-subtitle></small>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="rules">
+          <b>Instruction to upload Signature</b>
+          <ol data-rules></ol>
+        </div>
+
+        <details class="settings" open>
+          <summary>⚙️ Signature Settings <span class="bn" style="color:var(--muted);font-weight:500;margin-left:6px;margin-right:auto">· নিজের মতো বদলান</span></summary>
+          <div class="inner">
+            <div class="sgrid">
+              <label>Min size (KB)<input type="number" step="1" min="0" data-s="minKB" /></label>
+              <label>Max size (KB)<input type="number" step="1" min="1" data-s="maxKB" /></label>
+            </div>
+            <div class="pxinfo" data-pxinfo></div>
+          </div>
+        </details>
+        <div class="err" data-err></div>
+
+        <label class="drop" data-drop>
+          <div class="big">⬆️</div>
+          <div><strong>Click to upload</strong> or drag &amp; drop your signature</div>
+          <p class="bn">সাদা কাগজে সই করে মোবাইলে ছবি তুলে আপলোড করুন</p>
+          <input type="file" accept="image/*" data-file />
+        </label>
+
+        <div class="editor" data-editor>
+          <div class="warn" data-warn></div>
+          <div class="stage-wrap">
+            <div class="stage" data-stage>
+              <canvas data-canvas></canvas>
+            </div>
+          </div>
+          <div class="hint">✋ Drag to move · Scroll / slider to zoom · Fill the box with your signature</div>
+
+          <div class="controls">
+            <div class="ctrl"><label>Zoom</label><input type="range" min="0.3" max="5" step="0.01" data-k="zoom" /><span class="val"></span></div>
+            <div class="ctrl"><label>Brightness</label><input type="range" min="50" max="160" step="1" data-k="brightness" /><span class="val"></span></div>
+            <div class="ctrl"><label>Contrast</label><input type="range" min="50" max="200" step="1" data-k="contrast" /><span class="val"></span></div>
+            <label class="toggle"><input type="checkbox" data-k="clean" /> Clean paper background <span class="bn" style="color:var(--muted)">(কাগজ সাদা)</span></label>
+            <div class="ctrl"><label>Clean level</label><input type="range" min="100" max="245" step="1" data-k="thr" /><span class="val"></span></div>
+            <label class="toggle"><input type="checkbox" data-k="ink" /> Darken ink <span class="bn" style="color:var(--muted)">(কালি গাঢ়)</span></label>
+          </div>
+
+          <div class="row">
+            <button class="btn ghost" data-act="rotL">⟲ Rotate</button>
+            <button class="btn ghost" data-act="rotR">⟳ Rotate</button>
+            <button class="btn ghost" data-act="reset">↺ Reset</button>
+            <button class="btn ghost" data-act="change">🖼 Change</button>
+          </div>
+          <button class="btn primary" data-act="make"></button>
+
+          <div class="result" data-result>
+            <img data-out alt="Final signature" />
+            <div class="info">
+              <h3 data-rtitle></h3>
+              <ul class="checks" data-checks></ul>
+              <a class="btn success" data-download>⬇ Download Signature</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="steps">
+    <h2>How to use <span class="bn" style="color:var(--muted);font-weight:500">· কীভাবে ব্যবহার করবেন</span></h2>
+    <div class="list">
+      <div class="step"><div class="n">1</div><div>Set size / DPI / KB as your form says<small class="bn">ফর্মের নিয়ম অনুযায়ী সেটিংস দিন</small></div></div>
+      <div class="step"><div class="n">2</div><div>Upload photo / signature<small class="bn">ছবি বা সিগনেচার আপলোড করুন</small></div></div>
+      <div class="step"><div class="n">3</div><div>Drag &amp; zoom, then click “Create”<small class="bn">ঠিক করে “Create” এ ক্লিক করুন</small></div></div>
+      <div class="step"><div class="n">4</div><div>Download &amp; upload in form<small class="bn">ডাউনলোড করে ফর্মে আপলোড করুন</small></div></div>
+    </div>
+  </div>
+  </div><!-- /tab-tools -->
+
+  <!-- ================= UPCOMING JOBS ================= -->
+  <div class="tab-panel" id="tab-jobs">
+    <div class="jobs-top">
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
+        <h2>📢 Upcoming Jobs — West Bengal &amp; SSC <span class="bn" style="color:var(--muted);font-weight:500;font-size:14px">· আসন্ন চাকরি</span></h2>
+        <button class="btn ghost" data-jobs-refresh style="padding:8px 12px;font-size:13px">🔄 Refresh</button>
+      </div>
+      <div class="stats" data-stats></div>
+      <div class="filters">
+        <div class="chips" data-board>
+          <button class="chip active" data-v="all">All</button>
+          <button class="chip" data-v="WB">🏛 West Bengal</button>
+          <button class="chip" data-v="SSC">🇮🇳 SSC</button>
+        </div>
+        <input class="search" type="search" placeholder="🔍 Search post, board… (e.g. Police, Clerk)" data-search />
+      </div>
+      <div class="chips" data-status>
+        <button class="chip active" data-v="all">All status</button>
+        <button class="chip" data-v="open">✅ Apply Open</button>
+        <button class="chip" data-v="soon">⏳ Opening Soon</button>
+        <button class="chip" data-v="upcoming">🔔 Notification Expected</button>
+        <button class="chip" data-v="exam">📝 Exam / Result</button>
+        <button class="chip" data-v="closed">Closed</button>
+      </div>
+      <div class="note" data-source></div>
+    </div>
+
+    <div class="news" data-official-wrap hidden>
+      <div class="news-head">
+        <h2>🏛 From Official Websites <span class="live" style="background:#16a34a">AUTO</span></h2>
+        <small data-official-status></small>
+      </div>
+      <div class="chips" data-cat style="margin-bottom:10px">
+        <button class="chip active" data-v="all">All</button>
+        <button class="chip" data-v="recruitment">📢 Recruitment</button>
+        <button class="chip" data-v="admit-card">🎫 Admit Card</button>
+        <button class="chip" data-v="result">🏆 Result</button>
+        <button class="chip" data-v="answer-key">🔑 Answer Key</button>
+        <button class="chip" data-v="interview">🗣 Interview</button>
+        <button class="chip" data-v="notice">📄 Notice</button>
+      </div>
+      <div class="news-list" data-official></div>
+    </div>
+
+    <div class="news">
+      <div class="news-head">
+        <h2>Latest Job News <span class="live">LIVE</span></h2>
+        <small data-news-status>Loading…</small>
+      </div>
+      <div class="news-list" data-news>
+        <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+    </div>
+
+    <div class="jobs" data-jobs></div>
+
+    <div class="sites">
+      <h2>🔗 Official Websites <span class="bn" style="color:var(--muted);font-weight:500;font-size:14px">· সরকারি ওয়েবসাইট</span></h2>
+      <div class="site-grid">
+        <a class="site" href="https://psc.wb.gov.in" target="_blank" rel="noopener"><div class="ab">PSC</div><div>WBPSC<small>West Bengal Public Service Commission</small></div></a>
+        <a class="site" href="https://www.westbengalssc.com" target="_blank" rel="noopener"><div class="ab">WBSSC</div><div>WBSSC<small>West Bengal School Service Commission</small></div></a>
+        <a class="site" href="https://prb.wb.gov.in" target="_blank" rel="noopener"><div class="ab">WBP</div><div>WB Police (WBPRB)<small>Police Recruitment Board</small></div></a>
+        <a class="site" href="https://www.wbhrb.in" target="_blank" rel="noopener"><div class="ab">HRB</div><div>WBHRB<small>Health Recruitment Board</small></div></a>
+        <a class="site" href="https://www.calcuttahighcourt.gov.in" target="_blank" rel="noopener"><div class="ab">HC</div><div>Calcutta High Court<small>Recruitment notices</small></div></a>
+        <a class="site" href="https://wbbpe.org" target="_blank" rel="noopener"><div class="ab">BPE</div><div>WBBPE<small>Board of Primary Education</small></div></a>
+        <a class="site" href="https://ssc.gov.in" target="_blank" rel="noopener"><div class="ab ssc">SSC</div><div>SSC<small>Staff Selection Commission</small></div></a>
+      </div>
+    </div>
+  </div><!-- /tab-jobs -->
+</main>
+
+<footer>
+  Made to help every job applicant ❤️ · Shuvradeep Datta ❤️ 2026-2027 
+</footer>
+
+<script>
+(() => {
+  const PREVIEW_LONG_SIDE = 640;   // preview canvas resolution (display only)
+  const MAX_OUTPUT_SIDE = 5000;    // safety limit for output pixels
+
+  const CONFIG = {
+    photo: {
+      fit: "cover",
+      label: "Photo",
+      settings: { wCm: 3.5, hCm: 4.5, dpi: 200, minKB: 100, maxKB: "", bg: "#ffffff" },
+      defaults: { zoom: 1, brightness: 100, contrast: 100, replaceBg: true, tol: 45 }
+    },
+    signature: {
+      fit: "contain",
+      label: "Signature",
+      settings: { wCm: 3.5, hCm: 1.5, dpi: 200, minKB: 80, maxKB: 150, bg: "#ffffff" },
+      defaults: { zoom: 1, brightness: 105, contrast: 120, clean: true, thr: 175, ink: false }
+    }
+  };
+
+  const hexToRgb = h => { const n = parseInt(h.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; };
+  const fmt = n => (+n).toString();
+
+  function setupCard(card, type) {
+    const cfg = CONFIG[type];
+    const S = { ...cfg.settings };
+    const $ = s => card.querySelector(s);
+    const drop = $("[data-drop]"), fileInput = $("[data-file]"), editor = $("[data-editor]");
+    const canvas = $("[data-canvas]"), stage = $("[data-stage]"), warn = $("[data-warn]"), errBox = $("[data-err]");
+    const result = $("[data-result]"), outImg = $("[data-out]"), checks = $("[data-checks]"), dl = $("[data-download]");
+    const makeBtn = $('[data-act="make"]');
+
+    let W = 0, H = 0;            // output pixel size
+    let img = null;
+    let st = {};
+    let settingsValid = true;
+
+    // ---------- Settings ----------
+    function minBytes() { return (+S.minKB || 0) * 1024; }                  // strict (1 KB = 1024) so it passes both rules
+    function maxBytes() { return S.maxKB === "" || S.maxKB == null ? Infinity : (+S.maxKB) * 1000; } // strict (1 KB = 1000)
+
+    function applySettings() {
+      // validate
+      const errs = [];
+      if (!(S.wCm > 0) || !(S.hCm > 0)) errs.push("Width and height must be greater than 0.");
+      if (!(S.dpi >= 50)) errs.push("DPI must be at least 50.");
+      if (S.minKB !== "" && S.minKB < 0) errs.push("Min size cannot be negative.");
+      if (maxBytes() !== Infinity && maxBytes() <= minBytes()) errs.push("Max size must be bigger than Min size.");
+      W = Math.round(S.wCm / 2.54 * S.dpi);
+      H = Math.round(S.hCm / 2.54 * S.dpi);
+      if (W > MAX_OUTPUT_SIDE || H > MAX_OUTPUT_SIDE) errs.push(`Output becomes ${W}×${H}px — too large. Lower the DPI or size.`);
+      settingsValid = errs.length === 0;
+      errBox.innerHTML = errs.map(e => "⚠ " + e).join("<br>");
+      errBox.classList.toggle("show", !settingsValid);
+      makeBtn.disabled = !settingsValid;
+
+      // preview canvas keeps the same aspect ratio as the output
+      if (W > 0 && H > 0) {
+        const k = PREVIEW_LONG_SIDE / Math.max(W, H);
+        canvas.width = Math.max(1, Math.round(W * k));
+        canvas.height = Math.max(1, Math.round(H * k));
+        const displayW = type === "photo" ? Math.min(240, 300 * W / H) : Math.min(360, 160 * W / H);
+        stage.style.width = Math.max(120, displayW) + "px";
+      }
+      updateTexts();
+      result.classList.remove("show");
+      render();
+    }
+
+    function sizeRuleText() {
+      const min = +S.minKB || 0, max = S.maxKB === "" ? null : +S.maxKB;
+      if (min && max) return `min ${min} KB, max ${max} KB`;
+      if (min) return `min ${min} KB`;
+      if (max) return `max ${max} KB`;
+      return "any size";
+    }
+
+    function updateTexts() {
+      const rules = $("[data-rules]"), subtitle = $("[data-subtitle]"), pxinfo = $("[data-pxinfo]");
+      if (type === "photo") {
+        const bgName = colourName(S.bg);
+        rules.innerHTML = `
+          <li>Please upload one recent passport size photograph with <strong>${bgName} background</strong>.</li>
+          <li>Size of the image should be <strong>${sizeRuleText()}</strong>.</li>
+          <li>Image should be <strong>.jpg or .jpeg</strong> format.</li>
+          <li>Scanner dpi should be <strong>${fmt(S.dpi)} dpi</strong>.</li>
+          <li>Dimension should be <strong>${fmt(S.wCm)} cm × ${fmt(S.hCm)} cm</strong>.</li>`;
+        subtitle.textContent = `পাসপোর্ট সাইজ ছবি — ${fmt(S.wCm)} cm × ${fmt(S.hCm)} cm · ${fmt(S.dpi)} DPI`;
+        pxinfo.innerHTML = `📐 Output: <b>${W} × ${H} px</b> &nbsp;(${fmt(S.wCm)} × ${fmt(S.hCm)} cm @ ${fmt(S.dpi)} DPI) · ${sizeRuleText()} · JPG`;
+        makeBtn.innerHTML = `✨ Create Photo (JPG · ${fmt(S.dpi)} DPI · ${sizeRuleText()})`;
+        // highlight active preset / swatch
+        card.querySelectorAll("[data-presets] .chip").forEach(c =>
+          c.classList.toggle("active", +c.dataset.w === +S.wCm && +c.dataset.h === +S.hCm));
+        card.querySelectorAll("[data-swatches] .sw").forEach(s =>
+          s.classList.toggle("active", s.dataset.c.toLowerCase() === S.bg.toLowerCase()));
+      } else {
+        rules.innerHTML = `
+          <li>Please upload your recent Signature <strong>${sizeRuleText()}</strong>.</li>
+          <li>Only <strong>JPEG and JPG</strong> format.</li>
+          <li class="bn">টিপ: সাদা কাগজে কালো/নীল কালিতে সই করে ছবি তুলুন।</li>`;
+        subtitle.textContent = `স্ক্যান করা সিগনেচার — ${sizeRuleText()}`;
+        pxinfo.innerHTML = `📐 Output: <b>${W} × ${H} px</b> (${fmt(S.wCm)} × ${fmt(S.hCm)} cm @ ${fmt(S.dpi)} DPI) · ${sizeRuleText()} · JPG`;
+        makeBtn.innerHTML = `✨ Create Signature (JPG · ${sizeRuleText()})`;
+      }
+    }
+
+    function colourName(hex) {
+      const names = { "#ffffff": "white", "#f3f4f6": "off-white", "#cfe3f7": "light blue", "#8ec5ff": "sky blue",
+        "#2563eb": "blue", "#dc2626": "red", "#d1d5db": "light grey" };
+      return names[hex.toLowerCase()] || `custom (${hex.toUpperCase()})`;
+    }
+
+    // bind settings inputs
+    card.querySelectorAll("[data-s]").forEach(inp => {
+      const k = inp.dataset.s;
+      inp.value = S[k];
+      inp.addEventListener("input", () => {
+        if (k === "bg") S.bg = inp.value;
+        else S[k] = inp.value === "" ? "" : parseFloat(inp.value);
+        applySettings();
+      });
+    });
+    card.querySelectorAll("[data-presets] .chip").forEach(c => c.addEventListener("click", e => {
+      e.preventDefault();
+      S.wCm = +c.dataset.w; S.hCm = +c.dataset.h;
+      $('[data-s="wCm"]').value = S.wCm; $('[data-s="hCm"]').value = S.hCm;
+      applySettings();
+    }));
+    card.querySelectorAll("[data-swatches] .sw").forEach(s => s.addEventListener("click", e => {
+      e.preventDefault();
+      S.bg = s.dataset.c;
+      $('[data-s="bg"]').value = S.bg;
+      applySettings();
+    }));
+
+    // ---------- File loading ----------
+    const resetState = () => { st = { ...cfg.defaults, x: 0, y: 0, rot: 0 }; syncControls(); };
+    const loadFile = file => {
+      if (!file || !file.type.startsWith("image/")) { alert("Please choose an image file."); return; }
+      const url = URL.createObjectURL(file);
+      const im = new Image();
+      im.onload = () => {
+        img = im;
+        resetState();
+        drop.style.display = "none";
+        editor.classList.add("show");
+        result.classList.remove("show");
+        const msgs = [];
+        if (type === "photo" && (im.naturalWidth < W || im.naturalHeight < H))
+          msgs.push(`⚠ Your image is small (${im.naturalWidth}×${im.naturalHeight}px). For best quality use an image at least ${W}×${H}px.`);
+        warn.innerHTML = msgs.join("<br>");
+        warn.classList.toggle("show", msgs.length > 0);
+        render();
+      };
+      im.onerror = () => alert("Could not read this image. Please try another JPG/PNG file.");
+      im.src = url;
+    };
+    fileInput.addEventListener("change", e => loadFile(e.target.files[0]));
+    ["dragenter", "dragover"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("drag"); }));
+    ["dragleave", "drop"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove("drag"); }));
+    drop.addEventListener("drop", e => loadFile(e.dataTransfer.files[0]));
+
+    // ---------- Edit controls ----------
+    const inputs = card.querySelectorAll("[data-k]");
+    function syncControls() {
+      inputs.forEach(inp => {
+        const k = inp.dataset.k;
+        if (inp.type === "checkbox") inp.checked = !!st[k]; else inp.value = st[k];
+        const v = inp.parentElement.querySelector(".val");
+        if (v) v.textContent = k === "zoom" ? (+st[k]).toFixed(2) + "×" : st[k];
+      });
+    }
+    inputs.forEach(inp => inp.addEventListener("input", () => {
+      st[inp.dataset.k] = inp.type === "checkbox" ? inp.checked : parseFloat(inp.value);
+      syncControls(); render(); result.classList.remove("show");
+    }));
+
+    card.querySelectorAll("[data-act]").forEach(b => b.addEventListener("click", () => {
+      const a = b.dataset.act;
+      if (a === "rotL") st.rot = (st.rot + 270) % 360;
+      if (a === "rotR") st.rot = (st.rot + 90) % 360;
+      if (a === "reset") resetState();
+      if (a === "change") { fileInput.value = ""; fileInput.click(); return; }
+      if (a === "make") { make(); return; }
+      result.classList.remove("show");
+      render();
+    }));
+
+    // ---------- Drag & zoom ----------
+    let drag = null;
+    stage.addEventListener("pointerdown", e => {
+      if (!img) return;
+      drag = { x: e.clientX, y: e.clientY, sx: st.x, sy: st.y };
+      stage.setPointerCapture(e.pointerId);
+    });
+    stage.addEventListener("pointermove", e => {
+      if (!drag) return;
+      const r = stage.getBoundingClientRect();
+      st.x = drag.sx + (e.clientX - drag.x) / r.width;
+      st.y = drag.sy + (e.clientY - drag.y) / r.height;
+      render();
+    });
+    const endDrag = () => { if (drag) { drag = null; result.classList.remove("show"); } };
+    stage.addEventListener("pointerup", endDrag);
+    stage.addEventListener("pointercancel", endDrag);
+    stage.addEventListener("wheel", e => {
+      if (!img) return;
+      e.preventDefault();
+      const zi = card.querySelector('[data-k="zoom"]');
+      st.zoom = Math.min(+zi.max, Math.max(+zi.min, st.zoom * (e.deltaY < 0 ? 1.06 : 1 / 1.06)));
+      syncControls(); render(); result.classList.remove("show");
+    }, { passive: false });
+
+    // ---------- Rendering ----------
+    function draw(cv) {
+      const w = cv.width, h = cv.height;
+      const ctx = cv.getContext("2d", { willReadFrequently: true });
+      ctx.fillStyle = type === "photo" ? S.bg : "#ffffff";
+      ctx.fillRect(0, 0, w, h);
+      if (!img) return;
+      const swap = st.rot % 180 !== 0;
+      const iw = swap ? img.naturalHeight : img.naturalWidth;
+      const ih = swap ? img.naturalWidth : img.naturalHeight;
+      const base = cfg.fit === "cover" ? Math.max(w / iw, h / ih) : Math.min(w / iw, h / ih);
+      const s = base * st.zoom;
+      ctx.save();
+      ctx.imageSmoothingQuality = "high";
+      ctx.translate(w / 2 + st.x * w, h / 2 + st.y * h);
+      ctx.rotate(st.rot * Math.PI / 180);
+      ctx.scale(s, s);
+      ctx.drawImage(img, -img.naturalWidth / 2, -img.naturalHeight / 2);
+      ctx.restore();
+
+      const data = ctx.getImageData(0, 0, w, h);
+      processPixels(data.data, w, h);
+      ctx.putImageData(data, 0, 0);
+    }
+
+    function processPixels(d, w, h) {
+      const b = st.brightness / 100, c = st.contrast / 100;
+      for (let i = 0; i < d.length; i += 4) {
+        for (let k = 0; k < 3; k++) {
+          let v = d[i + k] * b;
+          v = (v - 128) * c + 128;
+          d[i + k] = v < 0 ? 0 : v > 255 ? 255 : v;
+        }
+      }
+      if (type === "photo" && st.replaceBg) replaceBackground(d, w, h, st.tol, hexToRgb(S.bg));
+      if (type === "signature") {
+        for (let i = 0; i < d.length; i += 4) {
+          const lum = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+          if (st.clean && lum >= st.thr) { d[i] = d[i + 1] = d[i + 2] = 255; }
+          else if (st.ink && lum < (st.clean ? st.thr : 160)) { d[i] *= 0.45; d[i + 1] *= 0.45; d[i + 2] *= 0.45; }
+        }
+      }
+    }
+
+    // Flood-fill from the top & side edges: pixels similar to the existing background get the new colour.
+    function replaceBackground(d, w, h, tol, [nr, ng, nb]) {
+      let r = 0, g = 0, bl = 0, n = 0;
+      const seeds = [];
+      const addRef = (x, y) => { const i = (y * w + x) * 4; r += d[i]; g += d[i + 1]; bl += d[i + 2]; n++; seeds.push(y * w + x); };
+      for (let x = 0; x < w; x++) addRef(x, 0);
+      for (let y = 0; y < Math.floor(h * 0.6); y++) { addRef(0, y); addRef(w - 1, y); }
+      r /= n; g /= n; bl /= n;
+      const tol2 = tol * tol;
+      const dist2 = p => { const i = p * 4; const dr = d[i] - r, dg = d[i + 1] - g, db = d[i + 2] - bl; return dr * dr + dg * dg + db * db; };
+
+      const mask = new Uint8Array(w * h);
+      const stack = [];
+      for (const p of seeds) if (!mask[p] && dist2(p) <= tol2) { mask[p] = 1; stack.push(p); }
+      while (stack.length) {
+        const p = stack.pop();
+        const x = p % w;
+        if (x > 0 && !mask[p - 1] && dist2(p - 1) <= tol2) { mask[p - 1] = 1; stack.push(p - 1); }
+        if (x < w - 1 && !mask[p + 1] && dist2(p + 1) <= tol2) { mask[p + 1] = 1; stack.push(p + 1); }
+        if (p >= w && !mask[p - w] && dist2(p - w) <= tol2) { mask[p - w] = 1; stack.push(p - w); }
+        if (p + w < w * h && !mask[p + w] && dist2(p + w) <= tol2) { mask[p + w] = 1; stack.push(p + w); }
+      }
+      for (let p = 0; p < mask.length; p++) {
+        const i = p * 4;
+        if (mask[p]) { d[i] = nr; d[i + 1] = ng; d[i + 2] = nb; continue; }
+        const x = p % w;
+        const edge = (x > 0 && mask[p - 1]) || (x < w - 1 && mask[p + 1]) || (p >= w && mask[p - w]) || (p + w < w * h && mask[p + w]);
+        if (edge) { d[i] = (d[i] + nr) / 2; d[i + 1] = (d[i + 1] + ng) / 2; d[i + 2] = (d[i + 2] + nb) / 2; }
+      }
+    }
+
+    let raf = 0;
+    function render() { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => draw(canvas)); }
+
+    // ---------- Export ----------
+    const toBytes = (cv, q) => new Promise(res => cv.toBlob(b => b.arrayBuffer().then(a => res(new Uint8Array(a))), "image/jpeg", q));
+
+    // Write DPI into the JFIF header (insert one if the browser didn't add it)
+    function setDPI(bytes, dpi) {
+      const isJFIF = bytes[2] === 0xFF && bytes[3] === 0xE0 &&
+        bytes[6] === 0x4A && bytes[7] === 0x46 && bytes[8] === 0x49 && bytes[9] === 0x46 && bytes[10] === 0;
+      if (isJFIF) {
+        bytes[13] = 1;
+        bytes[14] = dpi >> 8; bytes[15] = dpi & 255;
+        bytes[16] = dpi >> 8; bytes[17] = dpi & 255;
+        return bytes;
+      }
+      const app0 = new Uint8Array([0xFF, 0xE0, 0x00, 0x10, 0x4A, 0x46, 0x49, 0x46, 0x00, 0x01, 0x01, 0x01,
+        dpi >> 8, dpi & 255, dpi >> 8, dpi & 255, 0x00, 0x00]);
+      const out = new Uint8Array(bytes.length + app0.length);
+      out.set(bytes.subarray(0, 2), 0);
+      out.set(app0, 2);
+      out.set(bytes.subarray(2), 2 + app0.length);
+      return out;
+    }
+
+    // Grow the file to the target size with JPEG comment (COM) segments — image pixels are untouched.
+    function padTo(bytes, target) {
+      let need = target - bytes.length;
+      if (need <= 0) return bytes;
+      const segs = [];
+      while (need > 0) {
+        const dataLen = Math.max(1, Math.min(65533, need - 4));
+        const seg = new Uint8Array(4 + dataLen);
+        seg[0] = 0xFF; seg[1] = 0xFE;
+        seg[2] = (dataLen + 2) >> 8; seg[3] = (dataLen + 2) & 255;
+        seg.fill(0x20, 4);
+        segs.push(seg);
+        need -= seg.length;
+      }
+      const app0Len = (bytes[4] << 8) | bytes[5];
+      const at = 4 + app0Len;
+      const out = new Uint8Array(bytes.length + segs.reduce((a, s) => a + s.length, 0));
+      out.set(bytes.subarray(0, at), 0);
+      let off = at;
+      for (const s of segs) { out.set(s, off); off += s.length; }
+      out.set(bytes.subarray(at), off);
+      return out;
+    }
+
+    // Choose a final size safely inside [min, max]
+    function targetBytes() {
+      const min = minBytes(), max = maxBytes();
+      let t = min > 0 ? min * 1.08 + 1024 : 0;
+      if (max !== Infinity) t = Math.min(t, (min + max) / 2);
+      return Math.round(t);
+    }
+
+    let lastUrl = null;
+    async function make() {
+      if (!img || !settingsValid) return;
+      const label = makeBtn.innerHTML;
+      makeBtn.disabled = true; makeBtn.innerHTML = "⏳ Processing…";
+      try {
+        const out = document.createElement("canvas");
+        out.width = W; out.height = H;
+        draw(out);
+
+        const max = maxBytes(), min = minBytes();
+        let q = 0.95, bytes = await toBytes(out, q);
+        while (bytes.length > max && q > 0.1) { q = Math.max(0.1, q - 0.05); bytes = await toBytes(out, q); }
+        bytes = setDPI(bytes, Math.round(S.dpi));
+        if (bytes.length < min) bytes = padTo(bytes, targetBytes());
+
+        const blob = new Blob([bytes], { type: "image/jpeg" });
+        if (lastUrl) URL.revokeObjectURL(lastUrl);
+        lastUrl = URL.createObjectURL(blob);
+        outImg.src = lastUrl;
+        outImg.style.width = Math.min(type === "photo" ? 140 : 220, (type === "photo" ? 180 : 90) * W / H) + "px";
+        dl.href = lastUrl;
+        const base = type === "photo" ? "passport_photo" : "signature";
+        dl.download = `${base}_${fmt(S.wCm)}x${fmt(S.hCm)}cm_${fmt(S.dpi)}dpi.jpg`;
+
+        const kb = (blob.size / 1024).toFixed(1);
+        const sizeOk = blob.size >= min && blob.size <= max;
+        const items = [
+          [true, `Format: JPG / JPEG`],
+          [true, `Dimension: ${fmt(S.wCm)} cm × ${fmt(S.hCm)} cm (${W} × ${H} px)`],
+          [true, `Resolution: ${fmt(S.dpi)} DPI`],
+          [sizeOk, `File size: ${kb} KB (required: ${sizeRuleText()})`],
+        ];
+        if (type === "photo") items.push([st.replaceBg,
+          st.replaceBg ? `Background: ${colourName(S.bg)}` : "Background replace is OFF — make sure your photo background is correct"]);
+        if (type === "signature") items.push([true, "Clean white background"]);
+        if (!sizeOk && blob.size > max) items.push([false, "Too big even at lowest quality — increase Max KB or lower DPI / size."]);
+        checks.innerHTML = items.map(([ok, t]) => `<li class="${ok ? "ok" : "no"}">${t}</li>`).join("");
+        $("[data-rtitle]").textContent = sizeOk ? `✅ Your ${cfg.label.toLowerCase()} is ready!` : `⚠ ${cfg.label} created, but size rule not met`;
+        result.classList.toggle("fail", !sizeOk);
+        result.classList.add("show");
+        result.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      } catch (err) {
+        alert("Something went wrong: " + err.message);
+      } finally {
+        makeBtn.innerHTML = label;
+        makeBtn.disabled = !settingsValid;
+      }
+    }
+
+    applySettings();
+  }
+
+  setupCard(document.getElementById("photoCard"), "photo");
+  setupCard(document.getElementById("signCard"), "signature");
+})();
+</script>
+
+<script>
+/* =====================================================================
+   UPCOMING JOBS  —  DYNAMIC DATA
+   ---------------------------------------------------------------------
+   1) Make a Google Sheet with these column headers (row 1):
+        board | org | title | posts | qualification | applyStart | applyEnd | examDate | stage | note | link
+      - board : WB  or  SSC
+      - dates : YYYY-MM-DD  or  DD-MM-YYYY  or  DD/MM/YYYY  (leave blank if not known)
+      - stage : upcoming | exam | closed   (used only when apply dates are blank / over)
+      (You can import "jobs-template.csv" to start.)
+   2) File → Share → Publish to web → choose the sheet → "Comma-separated values (.csv)" → Publish
+   3) Paste that link below. Edit the sheet any time — the website updates itself.
+   ===================================================================== */
+const JOBS_SHEET_CSV_URL = "";   // ← paste your published Google Sheet CSV link here
+const JOBS_AUTO_REFRESH_MIN = 15;
+
+// Fallback list (used when no sheet link is set or it can't be loaded). Last checked: 3 Dec 2026
+const BUILTIN_JOBS_CHECKED = "3 Dec 2026";
+const BUILTIN_JOBS = [
+  { board: "WB", org: "WBPSC", title: "West Bengal Audit & Accounts Service", posts: "20", qualification: "Graduate", applyStart: "2026-12-02", applyEnd: "2026-12-22", note: "Pay ₹56,100–1,44,300. Last date 3 PM.", link: "https://psc.wb.gov.in" },
+  { board: "WB", org: "WBPSC", title: "Livestock Development Assistant (ARD Dept.)", posts: "270", applyStart: "2026-12-07", applyEnd: "2026-12-27", note: "Last date 3 PM. Edit window 31 Dec – 6 Jan.", link: "https://psc.wb.gov.in" },
+  { board: "WB", org: "WBPSC", title: "Veterinary Pharmacist", posts: "100", applyStart: "2026-12-08", applyEnd: "2026-12-28", note: "Last date 3 PM. Edit window 1 – 7 Jan.", link: "https://psc.wb.gov.in" },
+  { board: "WB", org: "WBPSC", title: "Veterinary Officer / BLDO / Asst. Director (Advt. 07/2026)", posts: "237", qualification: "B.V.Sc. & A.H.", applyStart: "2026-12-09", applyEnd: "2026-12-29", link: "https://psc.wb.gov.in" },
+  { board: "WB", org: "WBPSC", title: "Clerkship Examination (Part I)", qualification: "Madhyamik (10th)", examDate: "2026-12-26", stage: "exam", note: "Exam 26 & 27 Dec 2026. Admit card from 14 Dec.", link: "https://psc.wb.gov.in" },
+  { board: "WB", org: "WBPRB", title: "WB Police Constable & SI (new recruitment)", qualification: "10th (Constable) / Graduate (SI)", stage: "upcoming", note: "Big vacancy expected — no official notice yet. Don't trust sites showing a last date without a WBPRB notice number.", link: "https://prb.wb.gov.in" },
+  { board: "WB", org: "WBPRB", title: "Kolkata Police Constable & Lady Constable 2024", posts: "3,969", examDate: "2026-11-29", stage: "exam", note: "Final written exam held 29 Nov 2026 — result awaited.", link: "https://prb.wb.gov.in" },
+  { board: "WB", org: "WBSSC", title: "1st SLST Non-Teaching — Group C & Group D", posts: "8,477", stage: "exam", note: "Preliminary interview lists published 5 Nov 2026.", link: "https://www.westbengalssc.com" },
+  { board: "SSC", org: "SSC", title: "GD Constable 2027", qualification: "10th pass", stage: "upcoming", note: "Notification expected (delayed from calendar). CBT planned Jan–Mar 2027.", link: "https://ssc.gov.in" },
+  { board: "SSC", org: "SSC", title: "CHSL 2026 (LDC / JSA / DEO)", qualification: "12th pass", applyStart: "2026-09-07", applyEnd: "2026-10-07", examDate: "2026-12-31", stage: "exam", note: "Tier-I exam running in December 2026.", link: "https://ssc.gov.in" },
+  { board: "SSC", org: "SSC", title: "CGL 2026", qualification: "Graduate", applyStart: "2026-05-21", applyEnd: "2026-06-25", stage: "exam", note: "Tier-I held 30 Sep – 30 Oct 2026. Result awaited.", link: "https://ssc.gov.in" },
+  { board: "SSC", org: "SSC", title: "MTS & Havaldar 2026", qualification: "10th pass", applyStart: "2026-08-20", applyEnd: "2026-09-20", stage: "exam", note: "Applications closed. Exam date to be announced.", link: "https://ssc.gov.in" }
+];
+
+(() => {
+  // ---------- Tabs ----------
+  const tabs = document.querySelectorAll(".tab");
+  function showTab(name) {
+    tabs.forEach(t => t.classList.toggle("active", t.dataset.tab === name));
+    document.querySelectorAll(".tab-panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + name));
+    if (location.hash !== "#" + name) history.replaceState(null, "", "#" + name);
+  }
+  tabs.forEach(t => t.addEventListener("click", () => showTab(t.dataset.tab)));
+  if (location.hash === "#jobs") showTab("jobs");
+
+  // ---------- Helpers ----------
+  const DAY = 86400000;
+  const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+  function parseDate(s) {
+    if (!s) return null;
+    s = String(s).trim();
+    let m = s.match(/^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})$/);
+    if (m) return new Date(+m[1], m[2] - 1, +m[3]);
+    m = s.match(/^(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})$/);
+    if (m) return new Date(+m[3], m[2] - 1, +m[1]);
+    const d = new Date(s);
+    return isNaN(d) ? null : new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  }
+  const fmtDate = d => d ? d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "";
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
+
+  function parseCSV(text) {
+    const rows = []; let row = [], cell = "", q = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (q) {
+        if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+        else if (c === '"') q = false;
+        else cell += c;
+      } else if (c === '"') q = true;
+      else if (c === ",") { row.push(cell); cell = ""; }
+      else if (c === "\n" || c === "\r") {
+        if (c === "\r" && text[i + 1] === "\n") i++;
+        row.push(cell); rows.push(row); row = []; cell = "";
+      } else cell += c;
+    }
+    if (cell !== "" || row.length) { row.push(cell); rows.push(row); }
+    const head = (rows.shift() || []).map(h => h.trim());
+    return rows.filter(r => r.some(v => v.trim() !== ""))
+      .map(r => Object.fromEntries(head.map((h, i) => [h, (r[i] || "").trim()])));
+  }
+
+  // Status is calculated live from today's date
+  function statusOf(j) {
+    const t = today(), s = parseDate(j.applyStart), e = parseDate(j.applyEnd), x = parseDate(j.examDate);
+    if (s && t < s) return { key: "soon", label: "Opening Soon", days: Math.round((s - t) / DAY) };
+    if (e && t <= e) return { key: "open", label: "Apply Open", days: Math.round((e - t) / DAY) };
+    const stage = (j.stage || "").toLowerCase();
+    if (stage === "upcoming") return { key: "upcoming", label: "Notification Expected" };
+    if (stage === "exam" || (x && t <= x)) return { key: "exam", label: x && t <= x ? "Exam Upcoming" : "Exam / Result" };
+    if (stage === "closed" || e) return { key: "closed", label: "Closed" };
+    return { key: "upcoming", label: "Notification Expected" };
+  }
+  const ORDER = { open: 0, soon: 1, upcoming: 2, exam: 3, closed: 4 };
+
+  // ---------- State ----------
+  let JOBS = [], board = "all", status = "all", query = "", sourceInfo = "";
+  const $ = s => document.querySelector(s);
+  const list = $("[data-jobs]"), stats = $("[data-stats]"), source = $("[data-source]");
+
+  function render() {
+    const all = JOBS.map(j => ({ ...j, st: statusOf(j) }));
+    const counts = { open: 0, soon: 0, upcoming: 0, exam: 0, closed: 0 };
+    all.forEach(j => counts[j.st.key]++);
+    const badge = $("[data-open-count]");
+    badge.hidden = !counts.open; badge.textContent = counts.open;
+    stats.innerHTML = `
+      <div class="stat"><b>${counts.open}</b>Apply Open</div>
+      <div class="stat"><b>${counts.soon}</b>Opening Soon</div>
+      <div class="stat"><b>${counts.upcoming}</b>Expected</div>
+      <div class="stat"><b>${counts.exam}</b>Exam / Result</div>`;
+
+    const q = query.toLowerCase();
+    const shown = all
+      .filter(j => board === "all" || (j.board || "").toUpperCase() === board)
+      .filter(j => status === "all" || j.st.key === status)
+      .filter(j => !q || [j.org, j.title, j.qualification, j.note, j.posts].join(" ").toLowerCase().includes(q))
+      .sort((a, b) => ORDER[a.st.key] - ORDER[b.st.key] || (a.st.days ?? 9999) - (b.st.days ?? 9999));
+
+    list.innerHTML = shown.length ? shown.map(card).join("") :
+      `<div class="empty">😕 No jobs match your filter.<br><span class="bn">এই ফিল্টারে কোনো চাকরি নেই।</span></div>`;
+    source.innerHTML = sourceInfo;
+  }
+
+  function card(j) {
+    const st = j.st, s = parseDate(j.applyStart), e = parseDate(j.applyEnd), x = parseDate(j.examDate);
+    const link = safeUrl(j.link);
+    let days = "";
+    if (st.key === "open") days = `<div class="days ${st.days <= 5 ? "urgent" : ""}">⏰ ${st.days === 0 ? "Last day today!" : st.days + " day" + (st.days > 1 ? "s" : "") + " left to apply"} <span class="bn">(${st.days} দিন বাকি)</span></div>`;
+    if (st.key === "soon") days = `<div class="days" style="color:#b45309">🗓 Opens in ${st.days} day${st.days > 1 ? "s" : ""}</div>`;
+    const isWB = (j.board || "").toUpperCase() === "WB";
+    return `
+      <article class="job ${st.key}">
+        <div class="job-head">
+          <span class="org ${isWB ? "" : "ssc"}">${esc(j.org || j.board)}</span>
+          <span class="pill ${st.key}">${esc(st.label)}</span>
+        </div>
+        <h3>${esc(j.title)}</h3>
+        <div class="meta">
+          ${j.posts ? `<div><span>👥</span><span>${esc(j.posts)} posts</span></div>` : ""}
+          ${j.qualification ? `<div><span>🎓</span><span>${esc(j.qualification)}</span></div>` : ""}
+          ${s || e ? `<div><span>🗓</span><span>Apply: ${fmtDate(s) || "?"} → <b>${fmtDate(e) || "?"}</b></span></div>` : ""}
+          ${x ? `<div><span>📝</span><span>Exam: ${fmtDate(x)}</span></div>` : ""}
+        </div>
+        ${j.note ? `<p class="desc">${esc(j.note)}</p>` : ""}
+        ${days}
+        <div class="row">
+          ${link ? `<a class="btn outline" href="${esc(link)}" target="_blank" rel="noopener">Official Site ↗</a>` : ""}
+          ${st.key === "open" || st.key === "soon" ? `<button class="btn primary" data-goto-tools>📷 Photo &amp; Sign</button>` : ""}
+        </div>
+      </article>`;
+  }
+
+  // ---------- Loading (Google Sheet → fallback) ----------
+  async function load() {
+    if (JOBS_SHEET_CSV_URL) {
+      try {
+        const sep = JOBS_SHEET_CSV_URL.includes("?") ? "&" : "?";
+        const res = await fetch(JOBS_SHEET_CSV_URL + sep + "t=" + Date.now(), { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const rows = parseCSV(await res.text()).filter(r => r.title);
+        if (!rows.length) throw new Error("sheet is empty");
+        JOBS = rows;
+        sourceInfo = `🟢 Live list — updated automatically · last refreshed ${new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" })}. Always confirm dates on the official website before applying.`;
+        render();
+        return;
+      } catch (err) {
+        console.warn("Could not load jobs sheet:", err);
+      }
+    }
+    JOBS = BUILTIN_JOBS;
+    sourceInfo = `ℹ Information last checked on ${BUILTIN_JOBS_CHECKED}. Status &amp; days-left update automatically. Always confirm dates on the official website before applying. <span class="bn">আবেদনের আগে অফিসিয়াল ওয়েবসাইটে মিলিয়ে নিন।</span>`;
+    render();
+  }
+
+  // ---------- Events ----------
+  const bindChips = (sel, set) => document.querySelectorAll(sel + " .chip").forEach(c => c.addEventListener("click", () => {
+    document.querySelectorAll(sel + " .chip").forEach(x => x.classList.toggle("active", x === c));
+    set(c.dataset.v); render();
+  }));
+  // ---------- LIVE NEWS (auto, no maintenance) ----------
+  // Latest recruitment headlines from Google News RSS, fetched through public CORS-friendly services.
+  const YEAR = new Date().getFullYear();
+  const NEWS_FEEDS = [
+    { board: "WB", tag: "WBPSC", q: `WBPSC recruitment notification` },
+    { board: "WB", tag: "WBSSC", q: `WBSSC recruitment notification` },
+    { board: "WB", tag: "WB Police", q: `WB Police recruitment ${YEAR}` },
+    { board: "WB", tag: "West Bengal", q: `West Bengal government job notification ${YEAR}` },
+    { board: "SSC", tag: "SSC", q: `SSC notification ${YEAR} apply online` },
+    { board: "SSC", tag: "SSC", q: `Staff Selection Commission recruitment ${YEAR}` }
+  ];
+  const NEWS_CACHE_KEY = "jobNewsCache.v1", NEWS_CACHE_MIN = 30, NEWS_MAX_AGE_DAYS = 45;
+  let NEWS = [], newsAt = 0, newsStale = false, AUTO = null, cat = "all";
+
+  // ---------- AUTO DATA from GitHub Actions (jobs-auto.json, updated 3× a day) ----------
+  const CAT_LABEL = { recruitment: "Recruitment", "admit-card": "Admit Card", result: "Result", "answer-key": "Answer Key", interview: "Interview", syllabus: "Syllabus", notice: "Notice" };
+  const noticeDate = i => i.published || (i.firstSeen && i.firstSeen !== "baseline" ? i.firstSeen.slice(0, 10) : "");
+  async function loadAuto() {
+    try {
+      const r = await fetch("jobs-auto.json?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      AUTO = await r.json();
+    } catch (e) { AUTO = null; }   // e.g. opened as a local file — section stays hidden
+    renderOfficial();
+  }
+  function renderOfficial() {
+    const wrap = $("[data-official-wrap]");
+    if (!AUTO || !AUTO.notices?.length) { wrap.hidden = true; return; }
+    wrap.hidden = false;
+    const q = query.toLowerCase(), now = Date.now();
+    const items = AUTO.notices
+      .filter(i => (board === "all" || i.board === board) && (cat === "all" || i.category === cat) && (!q || (i.title + " " + i.org).toLowerCase().includes(q)))
+      .sort((a, b) => noticeDate(b).localeCompare(noticeDate(a)))
+      .slice(0, 60);
+    const isNew = i => (i.published && now - Date.parse(i.published) < 7 * DAY) || (i.firstSeen && i.firstSeen !== "baseline" && now - Date.parse(i.firstSeen) < 3 * DAY);
+    $("[data-official-status]").textContent = `Checked ${timeAgo(Date.parse(AUTO.updatedAt))} · ${AUTO.notices.length} notices`;
+    $("[data-official]").innerHTML = items.length ? items.map(i => `
+      <a class="news-item" href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener">
+        <span class="tag ${i.board === "SSC" ? "ssc" : ""}">${esc(i.org)}</span>
+        <div><div class="t">${esc(i.title)}${isNew(i) ? '<span class="new">NEW</span>' : ""}</div>
+        <div class="s">${esc(CAT_LABEL[i.category] || "Notice")}${noticeDate(i) ? " · " + fmtDate(parseDate(noticeDate(i))) : ""}</div></div>
+      </a>`).join("") : `<div class="empty" style="padding:20px">No notices for this filter.</div>`;
+  }
+  document.querySelectorAll("[data-cat] .chip").forEach(c => c.addEventListener("click", () => {
+    document.querySelectorAll("[data-cat] .chip").forEach(x => x.classList.toggle("active", x === c));
+    cat = c.dataset.v; renderOfficial();
+  }));
+
+  const rssUrl = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-IN&gl=IN&ceid=IN:en`;
+
+  async function fetchFeed(feed) {
+    const url = rssUrl(feed.q), enc = encodeURIComponent(url);
+    const withTimeout = (p, ms = 12000) => Promise.race([p, new Promise((_, r) => setTimeout(() => r(new Error("timeout")), ms))]);
+    const parseXml = txt => {
+      const doc = new DOMParser().parseFromString(txt, "text/xml");
+      const items = [...doc.querySelectorAll("item")];
+      if (!items.length) throw new Error("no items");
+      return items.map(it => ({ title: it.querySelector("title")?.textContent || "", link: it.querySelector("link")?.textContent || "", pubDate: it.querySelector("pubDate")?.textContent || "", source: it.querySelector("source")?.textContent || "" }));
+    };
+    const attempts = [
+      async () => { const r = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${enc}`); const j = await r.json(); if (j.status !== "ok" || !j.items?.length) throw new Error("rss2json"); return j.items.map(i => ({ title: i.title, link: i.link, pubDate: i.pubDate, source: i.author || "" })); },
+      async () => parseXml(await (await fetch(`https://api.allorigins.win/raw?url=${enc}`)).text()),
+      async () => parseXml(await (await fetch(`https://api.codetabs.com/v1/proxy?quest=${enc}`)).text())
+    ];
+    for (const a of attempts) { try { return (await withTimeout(a())).map(i => ({ ...i, board: feed.board, tag: feed.tag })); } catch (e) { /* try next */ } }
+    return [];
+  }
+
+  const JOB_WORDS = /recruit|vacanc|notification|apply|admit|result|exam|post|bharti|job|form|answer key|merit|interview|calendar/i;
+  async function loadNews(force = false) {
+    const box = $("[data-news]"), stat = $("[data-news-status]");
+    // Prefer news collected by GitHub Actions (no browser proxy needed)
+    if (AUTO && AUTO.news?.length && Date.now() - Date.parse(AUTO.updatedAt) < 2 * DAY) {
+      NEWS = AUTO.news; renderNews(Date.parse(AUTO.updatedAt)); return;
+    }
+    try {
+      const c = JSON.parse(localStorage.getItem(NEWS_CACHE_KEY) || "null");
+      if (!force && c && Date.now() - c.at < NEWS_CACHE_MIN * 60000 && c.items.length) {
+        NEWS = c.items; renderNews(c.at); return;
+      }
+    } catch (e) {}
+    stat.textContent = "Fetching latest news…";
+    const results = (await Promise.all(NEWS_FEEDS.map(fetchFeed))).flat();
+    const seen = new Set(), cutoff = Date.now() - NEWS_MAX_AGE_DAYS * DAY;
+    NEWS = results
+      .map(i => { const parts = i.title.split(" - "); const src = i.source || (parts.length > 1 ? parts.pop() : ""); return { ...i, title: parts.join(" - ").trim(), source: src.trim(), time: new Date(i.pubDate).getTime() || 0 }; })
+      .filter(i => i.title && safeUrl(i.link) && i.time > cutoff && JOB_WORDS.test(i.title))
+      .filter(i => { const k = i.title.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; })
+      .sort((a, b) => b.time - a.time)
+      .slice(0, 40);
+    if (NEWS.length) {
+      try { localStorage.setItem(NEWS_CACHE_KEY, JSON.stringify({ at: Date.now(), items: NEWS })); } catch (e) {}
+      renderNews(Date.now());
+    } else {
+      const c = JSON.parse(localStorage.getItem(NEWS_CACHE_KEY) || "null");
+      if (c && c.items.length) { NEWS = c.items; renderNews(c.at, true); return; }
+      stat.textContent = "Couldn't load live news right now";
+      box.innerHTML = `<div class="empty" style="padding:20px">📡 Live news couldn't load (network blocked or offline). Use the official website links below.<br><span class="bn">লাইভ খবর লোড হয়নি — নিচের অফিসিয়াল লিংক দেখুন।</span></div>`;
+    }
+  }
+
+  function timeAgo(t) {
+    const m = Math.round((Date.now() - t) / 60000);
+    if (m < 60) return `${Math.max(1, m)} min ago`;
+    const h = Math.round(m / 60); if (h < 24) return `${h} hr ago`;
+    const d = Math.round(h / 24); return d === 1 ? "yesterday" : `${d} days ago`;
+  }
+
+  function renderNews(at, stale) {
+    const box = $("[data-news]"), stat = $("[data-news-status]");
+    newsAt = at; newsStale = !!stale;
+    if (!NEWS.length) return;
+    const q = query.toLowerCase();
+    const items = NEWS.filter(i => (board === "all" || i.board === board) && (!q || (i.title + " " + i.tag).toLowerCase().includes(q)));
+    stat.textContent = `${stale ? "⚠ Offline — showing saved news · " : "Auto-updated · "}${timeAgo(at)}`;
+    box.innerHTML = items.length ? items.map(i => `
+      <a class="news-item" href="${esc(i.link)}" target="_blank" rel="noopener">
+        <span class="tag ${i.board === "SSC" ? "ssc" : ""}">${esc(i.tag)}</span>
+        <div><div class="t">${esc(i.title)}${Date.now() - i.time < 2 * DAY ? '<span class="new">NEW</span>' : ""}</div>
+        <div class="s">${esc(i.source)}${i.source ? " · " : ""}${timeAgo(i.time)}</div></div>
+      </a>`).join("") : `<div class="empty" style="padding:20px">No news for this filter.</div>`;
+  }
+
+  bindChips("[data-board]", v => { board = v; renderNews(newsAt, newsStale); renderOfficial(); });
+  bindChips("[data-status]", v => status = v);
+  $("[data-search]").addEventListener("input", e => { query = e.target.value.trim(); render(); renderNews(newsAt, newsStale); renderOfficial(); });
+  const refreshAll = async force => { load(); await loadAuto(); loadNews(force); };
+  $("[data-jobs-refresh]").addEventListener("click", () => refreshAll(true));
+  refreshAll(false);
+  setInterval(() => refreshAll(true), NEWS_CACHE_MIN * 60000);
+  list.addEventListener("click", e => {
+    if (e.target.closest("[data-goto-tools]")) { showTab("tools"); window.scrollTo({ top: 0, behavior: "smooth" }); }
+  });
+
+  load();
+  setInterval(load, JOBS_AUTO_REFRESH_MIN * 60000);
+})();
+</script>
+</body>
+</html>
