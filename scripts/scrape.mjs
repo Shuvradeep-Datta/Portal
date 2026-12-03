@@ -15,7 +15,6 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "jobs-auto.json");
 
 // ---------------- Official websites to watch ----------------
-// Add more sources here any time. Every link on the page whose text looks like a notice is collected.
 const SOURCES = [
   { board: "WB", org: "WBPSC", url: "https://psc.wb.gov.in/whats_new.jsp" },
   { board: "WB", org: "WBPSC", url: "https://psc.wb.gov.in/advertisement.jsp" },
@@ -27,14 +26,15 @@ const SOURCES = [
   { board: "SSC", org: "SSC", url: "https://ssc.gov.in/" }
 ];
 
-// ---------------- Google News searches (also covers SSC, whose site is JavaScript-only) ----------------
+// ---------------- Google News searches (covers JS-only & geo-blocked sites too) ----------------
 const YEAR = new Date().getFullYear();
-const WB_RE = /west bengal|\bwb\b|wbpsc|wbssc|wbp\b|wbprb|wbhrb|kolkata|bengal|calcutta|wbcs/i;
+const WB_RE = /west bengal|\bwb\b|wbpsc|wbssc|wbp\b|wbprb|wbhrb|kolkata|bengal|calcutta|wbcs|high court/i;
 const SSC_RE = /\bssc\b|staff selection/i;
 const NEWS_FEEDS = [
-  { board: "WB", tag: "WBPSC", q: "WBPSC recruitment notification", must: WB_RE },
-  { board: "WB", tag: "WBSSC", q: "WBSSC recruitment notification", must: WB_RE },
-  { board: "WB", tag: "WB Police", q: `WB Police recruitment ${YEAR}`, must: WB_RE },
+  { board: "WB", tag: "WBPSC", q: `WBPSC notification ${YEAR}`, must: WB_RE },
+  { board: "WB", tag: "WBSSC", q: `WBSSC recruitment notification ${YEAR}`, must: WB_RE },
+  { board: "WB", tag: "WB Police", q: `WB Police OR WBPRB recruitment ${YEAR}`, must: WB_RE },
+  { board: "WB", tag: "Calcutta HC", q: `Calcutta High Court recruitment ${YEAR}`, must: WB_RE },
   { board: "WB", tag: "West Bengal", q: `West Bengal government job notification ${YEAR}`, must: WB_RE },
   { board: "SSC", tag: "SSC", q: `SSC notification ${YEAR} apply online`, must: SSC_RE },
   { board: "SSC", tag: "SSC", q: `Staff Selection Commission recruitment ${YEAR}`, must: SSC_RE }
@@ -44,22 +44,22 @@ const NOTICE_WORDS = /recruit|advertisement|advt|notification|vacanc|notice|exam
 const SKIP_WORDS = /^(home|about|contact|faq|login|sign in|register|click here|download|view all|more|read more|archive|sitemap|help|rti|tender)s?$|^(login|log in|sign in)\b/i;
 const JOB_WORDS = /recruit|vacanc|notification|apply|admit|result|exam|post|bharti|job|form|answer key|merit|interview|calendar/i;
 
-const KEEP_DAYS = 120;      // forget notices not seen on the site for this long
-const MAX_PER_ORG = 400;    // stored per site (the website shows only the latest ones)
+const KEEP_DAYS = 120;
+const MAX_PER_ORG = 400;
 const NEWS_MAX_AGE_DAYS = 45;
 const DAY = 86400000;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // ---------------- HTTP helper (follows redirects, tolerates broken gov SSL chains) ----------------
-function get(url, { insecure = false, redirects = 5, timeout = 25000 } = {}) {
+function get(url, { insecure = false, redirects = 5, timeout = 10000 } = {}) {
   return new Promise((resolve, reject) => {
     const lib = url.startsWith("https") ? https : http;
     const req = lib.get(url, {
       timeout,
       rejectUnauthorized: !insecure,
-      // Some gov servers still need legacy TLS renegotiation
       ...(insecure ? { secureOptions: crypto.constants.SSL_OP_LEGACY_SERVER_CONNECT } : {}),
       headers: {
-        "User-Agent": "Mozilla/5.0 (compatible; JobApplyHelperBot/1.0)",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-IN,en;q=0.9"
       }
@@ -68,7 +68,10 @@ function get(url, { insecure = false, redirects = 5, timeout = 25000 } = {}) {
         res.resume();
         return resolve(get(new URL(res.headers.location, url).href, { insecure, redirects: redirects - 1, timeout }));
       }
-      if (res.statusCode !== 200) { res.resume(); return reject(new Error("HTTP " + res.statusCode)); }
+      if (res.statusCode !== 200) {
+        res.resume();
+        return reject(new Error("HTTP " + res.statusCode));
+      }
       const chunks = [];
       res.on("data", c => chunks.push(c));
       res.on("end", () => resolve(Buffer.concat(chunks).toString("utf8")));
@@ -77,11 +80,23 @@ function get(url, { insecure = false, redirects = 5, timeout = 25000 } = {}) {
     req.on("error", reject);
   });
 }
-async function fetchText(url) {
-  try { return await get(url); }
-  catch (e) {
-    if (/certificate|self.signed|unable to verify|SSL|CERT|EPROTO|renegotiation/i.test(e.message)) return get(url, { insecure: true }); // read-only public pages
-    throw e;
+
+async function fetchText(url, retries = 1) {
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      return await get(url);
+    } catch (e) {
+      if (/certificate|self.signed|unable to verify|SSL|CERT|EPROTO|renegotiation/i.test(e.message)) {
+        try {
+          return await get(url, { insecure: true });
+        } catch (sslErr) {
+          if (attempt === retries) throw sslErr;
+        }
+      } else if (attempt === retries) {
+        throw e;
+      }
+      await sleep(1500);
+    }
   }
 }
 
@@ -122,7 +137,6 @@ function categorise(t) {
   return "notice";
 }
 
-// Many notices carry their date in the file name (…_20261105145652_…) or text ("dated 12.10.2026")
 function findDate(text, link) {
   const ok = (y, m, d) => {
     const dt = new Date(Date.UTC(+y, +m - 1, +d));
@@ -133,7 +147,7 @@ function findDate(text, link) {
   const file = decodeURIComponent(link.split(/[?#]/)[0].split("/").pop() + " " + (link.split("?")[1] || ""));
   m = file.match(/(?:^|\D)(20\d{2})(\d{2})(\d{2})(?:\d{4,6})?(?:\D|$)/);
   if (m) { const r = ok(m[1], m[2], m[3]); if (r) return r; }
-  m = file.match(/(?:^|\D)(\d{2})(\d{2})(20\d{2})\d{4,6}(?:\D|$)/);   // e.g. 25112026104610
+  m = file.match(/(?:^|\D)(\d{2})(\d{2})(20\d{2})\d{4,6}(?:\D|$)/);
   if (m) { const r = ok(m[3], m[2], m[1]); if (r) return r; }
   return null;
 }
@@ -155,31 +169,31 @@ async function scrapeSources() {
   return { items, report };
 }
 
-const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function scrapeNews(prevNews = []) {
   const all = [];
   for (const f of NEWS_FEEDS) {
-    await sleep(2000);   // be polite — avoids HTTP 429 from Google
+    await sleep(2000);
     try {
       const url = `https://news.google.com/rss/search?q=${encodeURIComponent(f.q)}&hl=en-IN&gl=IN&ceid=IN:en`;
       let xml;
-      try { xml = await fetchText(url); }
-      catch (e) { if (!/429/.test(e.message)) throw e; await sleep(15000); xml = await fetchText(url); }
+      try { xml = await fetchText(url, 0); }
+      catch (e) { if (!/429/.test(e.message)) throw e; await sleep(15000); xml = await fetchText(url, 0); }
       for (const it of xml.match(/<item>[\s\S]*?<\/item>/g) || []) {
         const tag = n => { const m = it.match(new RegExp(`<${n}[^>]*>([\\s\\S]*?)<\\/${n}>`)); return m ? decode(m[1].replace(/<!\[CDATA\[|\]\]>/g, "")).trim() : ""; };
         let title = tag("title"), source = tag("source");
         const parts = title.split(" - ");
         if (parts.length > 1) { const last = parts.pop(); source = source || last; title = parts.join(" - "); }
         const time = Date.parse(tag("pubDate")) || 0;
-        if (f.must && !f.must.test(title)) continue;   // keep only WB / SSC related headlines
-        all.push({ board: f.board, tag: f.tag, title: title.trim(), link: tag("link"), source, time });
+        const link = tag("link") || tag("guid");
+        if (f.must && !f.must.test(`${title} ${source}`)) continue;
+        all.push({ board: f.board, tag: f.tag, title: title.trim(), link, source, time });
       }
     } catch (e) {
       console.log(`✖ news "${f.q}" failed (${e.message})`);
     }
   }
   const seen = new Set(), cutoff = Date.now() - NEWS_MAX_AGE_DAYS * DAY;
-  return [...all, ...prevNews]   // keep earlier headlines if some feeds failed this time
+  return [...all, ...prevNews]
     .filter(i => i.title && /^https?:\/\//.test(i.link) && i.time > cutoff && JOB_WORDS.test(i.title))
     .filter(i => { const k = i.title.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; })
     .sort((a, b) => b.time - a.time)
@@ -200,26 +214,35 @@ function merge(prev, fresh, now) {
     map.set(k, { ...i, firstSeen: old?.firstSeen || now, lastSeen: now });
   }
   const isFirstRun = !prev || prev.length === 0;
-  const list = [...map.values()]
+  const active = [...map.values()]
     .filter(i => Date.parse(i.lastSeen) > Date.now() - KEEP_DAYS * DAY)
-    // On the very first run everything is "old", so nothing is wrongly marked NEW.
-    .map(i => isFirstRun ? { ...i, firstSeen: "baseline" } : i)
-    .sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
+    .map(i => isFirstRun ? { ...i, firstSeen: "baseline" } : i);
+
+  // Keep the most recently seen notices per org so MAX_PER_ORG doesn't drop older active notices
+  active.sort((a, b) => String(b.lastSeen || "").localeCompare(String(a.lastSeen || "")));
   const perOrg = {};
-  return list.filter(i => (perOrg[i.org] = (perOrg[i.org] || 0) + 1) <= MAX_PER_ORG);
+  const trimmed = active.filter(i => (perOrg[i.org] = (perOrg[i.org] || 0) + 1) <= MAX_PER_ORG);
+
+  return trimmed.sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
 }
 
 // ---------------- Main ----------------
 const now = new Date().toISOString();
 let prev = {};
-try { prev = JSON.parse(fs.readFileSync(OUT, "utf8")); } catch { /* first run */ }
+if (fs.existsSync(OUT)) {
+  try {
+    prev = JSON.parse(fs.readFileSync(OUT, "utf8"));
+  } catch (e) {
+    console.error(`✖ Failed to parse existing ${OUT}: ${e.message}`);
+    process.exit(1);
+  }
+}
 
 const { items, report } = await scrapeSources();
 report.forEach(r => console.log(r));
 const news = await scrapeNews(prev.news || []);
 console.log(`✔ news: ${news.length} items`);
 
-// If every source failed, keep the previous data instead of wiping it.
 const notices = items.length ? merge(prev.notices, items, now) : (prev.notices || []);
 const out = {
   updatedAt: now,
@@ -237,5 +260,3 @@ if (before === after && prev.updatedAt) {
   const newCount = notices.filter(i => i.firstSeen === now).length;
   console.log(`Saved ${OUT} — ${notices.length} notices (${newCount} new), ${out.news.length} news.`);
 }
-
-
