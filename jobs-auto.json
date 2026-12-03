@@ -1,6 +1,376 @@
 {
-  "updatedAt": "2026-12-03T18:03:27.969Z",
+  "updatedAt": "2026-12-03T19:20:40.599Z",
   "notices": [
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Result for Oral Interview and Lecture Demonstration (XI-XII)",
+      "link": "https://westbengalssc.com/resultVerif0912/search/",
+      "category": "result",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Result for Oral Interview and Lecture Demonstration (IX-X)",
+      "link": "https://westbengalssc.com/resultVerif0912/search0910/",
+      "category": "result",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Intimation Letter for Oral Interview and Lecture Demonstration (XI-XII)",
+      "link": "https://westbengalssc.com/ptintimationletter1112/search/",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Result for Preliminary Interview (Group-Clerk)",
+      "link": "https://westbengalssc.com/resultGrpC/",
+      "category": "result",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Result for Preliminary Interview (Group-D)",
+      "link": "https://westbengalssc.com/resultGrpD/",
+      "category": "result",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "How to Apply for NTS",
+      "link": "https://wbsschelpdesk.com/info/downloads/nts/How%20to%20apply%20NTS_latest.pdf",
+      "category": "recruitment",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Download Admit Card Without Login (For Group-D Only)",
+      "link": "https://www.westbengalssc.com/admitWlGroupD/searchResult/",
+      "category": "admit-card",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Intimation Letter for Oral Interview and Lecture Demonstration (IX-X)",
+      "link": "https://westbengalssc.com/ptintimationletter0910/search/",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "NOTICE dated 07.03.2026 on debarring from appearing in exam dated 08.03.2026 icw 1st SLST(NTS), 2025.",
+      "link": "https://www.westbengalssc.com/downloads/notice/NOTICE%20dated%2007_03_26%20on%20debarring%20from%20appearing%20in%20exam%20dated%2008_03_26_mrgd.pdf",
+      "category": "notice",
+      "published": "2026-03-07",
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Notice dated 12.10.2026 regarding Publication of Revised Priliminary List of candidates for Interview for selection to the posts of Assitant Teachers icw 2nd SLST(AT), 2025 for Class Level IX-X.",
+      "link": "https://www.westbengalssc.com/downloads/notice/Notice_RevisedPriliminaryList_IX-X_2ndSLSTAT2025_12_Oct_2026_merged.pdf",
+      "category": "interview",
+      "published": "2026-10-12",
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Substitute vacancy for ARABIC(PG) and SOCIOLOGY(PG) for 1st Phase(Part-III) Counselling to be held on 20.04.26 as per WBBSE letter Admin/2139 Dated 17.04.26 icw 2nd SLST(AT), 2025 for Class Level XI-XII",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_17.04.2026.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Substitute vacancy for Mathematics(PG) for counselling to be held on and from 13.04.26 as per WBBSE letter Admin/2116-B Dated 30.03.26 and Admin/2137 Dated 10.04.26",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_MATHEMATICS_41_30.03.2026_10.04.2026.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter Admin/2116-B Dated 30.03.26",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_GEOGRAPHY_2_27.03.2026_30.04.2026.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter Admin/2132 Dated 07.04.26",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_GEOGRAPHY_30_07.04.2026.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter Admin/2130 Dated 06.04.26",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_GEOGRAPHY_17_06.04.2026.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Substitute vacancy for History(PG) for counselling to be held on and from 06.04.26 as per WBBSE letter Admin/2130 Dated 06.04.26",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_HISTORY_06.04.2026.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Substitute vacancy for Political Science(PG) for counselling to be held on and from 01.04.26 as per WBBSE letter Admin/2116-B Dated 30.03.26",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_POLITICAL_SCIENCE_30.03.2026.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Substitute vacancy in different subjects for counselling to be held on and from 27.03.26 as per WBBSE letter Admin/2114 Dated 25.03.26",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_250326.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Substitute vacancy in different subjects for counselling to be held on and from 25.03.26 as per WBBSE letter Admin/2110-B Dated 24.03.26",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_240326.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Substitute vacancy in different subjects for counselling to be held on and from 24.03.26 as per WBBSE letter 110/Sec/Appt. Cell-B/26 dated 23.03.26",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_230326.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Notice dated 19.03.2026 regarding Publication of Combined Merit List for 1st Phase(Part-II) Counselling icw 2nd SLST(AT), 2025 for Class Level XI-XII.",
+      "link": "https://www.westbengalssc.com/downloads/notice/Notice%20For%20Downloading%20Intimation%20Letters%20for%20Counselling%20-%20XI-XII%20Phase-1%20Part-II%20Memo%20No%20608%20dt%2019.03.2026.pdf",
+      "category": "result",
+      "published": "2026-03-19",
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Click here to Download Combined Merit List for 1st Phase(Part-II) Counselling icw 2nd SLST(AT), 2025 for Class Level XI-XII.",
+      "link": "https://www.westbengalssc.com/downloads/notice/MeritList_1112_counselling_1P_PARTII.pdf",
+      "category": "result",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Download Intimation Letter for 1st phase (Part II) counselling of 2nd SLST, 2025 (AT), for Class Level XI-XII",
+      "link": "https://www.westbengalssc.com/intimationletter1112/",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Download Intimtion Letter for Verification of Documents (in continuation of our earlier notification vide Memo No : 532/7016/CSSC/ESTT/2026 Dated : 09.03.2026) icw 2nd SLST(AT), 2025 [Class Level - IX-X]",
+      "link": "https://westbengalssc.com/resultVerif0912/search0910/",
+      "category": "interview",
+      "published": "2026-03-09",
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "List of Final Vacancies uploaded on 18.03.2026 for Class level XI-XII (As received from WBBSE) regarding Counselling 1st Phase (Part-II) icw 2nd SLST(AT), 2025",
+      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112_p1_part2.pdf",
+      "category": "interview",
+      "published": "2026-03-18",
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Notice dated 18.03.2026 for publication of schedule for 1st phase (Part II) counselling of 2nd SLST, 2025 (AT), for Class Level XI-XII",
+      "link": "https://www.westbengalssc.com/downloads/notice/Notice-dated-18.03.2026-schedule-1st-phase(Part-II)-counselling-2nd-SLST-2025%20(AT)-XI-XII.pdf",
+      "category": "interview",
+      "published": "2026-03-18",
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "REVISED PRELIMINARY INTERVIEW LIST AFTER CATEGORY UPDATION IN COMPLIANCE WITH HON'BLE HIGH COURT IN MAT 2115 OF 2025, AND MAT 2196 OF 2025 UNDER 2ND SLST ASSISTANT TEACHER(CLASS LEVEL - IX-X), 2025",
+      "link": "https://westbengalssc.com/resultVerif0912/search0910/",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Notice dated 09.03.2026 regarding Tentative Schedule for Counselling (XI-XII) and Verifcation/Interview (Classes IX-X) icw 2nd SLST(AT), 2025",
+      "link": "https://www.westbengalssc.com/downloads/notice/ScheduleCounselling_Verification_Interview_2nd%20SLST_AT2025_09_March_2026.pdf",
+      "category": "interview",
+      "published": "2026-03-09",
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Notice dated 17.02.2026 for publication of schedule for 1st phase (Part I) counselling of 2nd SLST, 2025 (AT), for Class Level XI-XII",
+      "link": "https://www.westbengalssc.com/downloads/notice/Notice%20Counselling%20Phase%201%20Part%20I%20in%20cw%202nd%20SLST-AT%202025%20class%20level%20XI-XII-17.02.2026.pdf",
+      "category": "interview",
+      "published": "2026-02-17",
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Notice dated 16.02.2026 for availing Scribe facility to eligible candidates icw 1st SLST (NTS), 2025 for the post of Clerk and Group-D.",
+      "link": "https://www.westbengalssc.com/downloads/notice/Public%20Notice%20-%20Scribe%20Form%20-%201st%20SLST-NTS%202025%20Dated%20-%2017022026.pdf",
+      "category": "recruitment",
+      "published": "2026-02-16",
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Download Scribe Form in c/w 1st SLST(NTS), 2025 for the post of Clerk and Group-D.",
+      "link": "https://www.westbengalssc.com/downloads/notice/Scribe%20Form%20-%20NTS%20-%202025.pdf",
+      "category": "recruitment",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Notice for Publication of Provisional Panel and Waiting List in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII",
+      "link": "https://www.westbengalssc.com/downloads/notice/Notice_21.01.26.pdf",
+      "category": "result",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Provisional Panel in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII",
+      "link": "https://www.westbengalssc.com/downloads/panelnwaitlist/FINAL_PANEL_SLST2_1112_REVISED.pdf",
+      "category": "result",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "List of Candidates who were called for interview cum Lecture Demostration but not Empanelled/Waitlisted due to various reasons in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII",
+      "link": "https://www.westbengalssc.com/downloads/rejectionlist/rejection_list_post_interview_lect%20demo_1112_21.01.2026.pdf",
+      "category": "result",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Schedule for Interview and Lecture Demonstration at the new premises of central commission in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII",
+      "link": "https://www.westbengalssc.com/downloads/notice/INTERVIEW-CUM-LECT-DEMO-CENTRAL-REGION-2ND-SLST(AT)-2025-XI-XII.pdf",
+      "category": "interview",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Click here to view the vacancies of Classes IX - X",
+      "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Assistant%20Teacher(IX-X)%20Category%20wise_13_June_2025.pdf",
+      "category": "recruitment",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
+    {
+      "board": "WB",
+      "org": "WBSSC",
+      "title": "Click here to view the vacancies of Classes XI- XII",
+      "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Assistant%20Teacher(XI-XII)%20Category%20wise_13_June_2025.pdf",
+      "category": "recruitment",
+      "published": null,
+      "firstSeen": "baseline",
+      "lastSeen": "2026-12-03T19:20:40.599Z"
+    },
     {
       "board": "WB",
       "org": "WBPSC",
@@ -1803,376 +2173,6 @@
     },
     {
       "board": "WB",
-      "org": "WBSSC",
-      "title": "Result for Oral Interview and Lecture Demonstration (XI-XII)",
-      "link": "https://westbengalssc.com/resultVerif0912/search/",
-      "category": "result",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Result for Oral Interview and Lecture Demonstration (IX-X)",
-      "link": "https://westbengalssc.com/resultVerif0912/search0910/",
-      "category": "result",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Intimation Letter for Oral Interview and Lecture Demonstration (XI-XII)",
-      "link": "https://westbengalssc.com/ptintimationletter1112/search/",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Result for Preliminary Interview (Group-Clerk)",
-      "link": "https://westbengalssc.com/resultGrpC/",
-      "category": "result",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Result for Preliminary Interview (Group-D)",
-      "link": "https://westbengalssc.com/resultGrpD/",
-      "category": "result",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "How to Apply for NTS",
-      "link": "https://wbsschelpdesk.com/info/downloads/nts/How%20to%20apply%20NTS_latest.pdf",
-      "category": "recruitment",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Download Admit Card Without Login (For Group-D Only)",
-      "link": "https://www.westbengalssc.com/admitWlGroupD/searchResult/",
-      "category": "admit-card",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Intimation Letter for Oral Interview and Lecture Demonstration (IX-X)",
-      "link": "https://westbengalssc.com/ptintimationletter0910/search/",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "NOTICE dated 07.03.2026 on debarring from appearing in exam dated 08.03.2026 icw 1st SLST(NTS), 2025.",
-      "link": "https://www.westbengalssc.com/downloads/notice/NOTICE%20dated%2007_03_26%20on%20debarring%20from%20appearing%20in%20exam%20dated%2008_03_26_mrgd.pdf",
-      "category": "notice",
-      "published": "2026-03-07",
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Notice dated 12.10.2026 regarding Publication of Revised Priliminary List of candidates for Interview for selection to the posts of Assitant Teachers icw 2nd SLST(AT), 2025 for Class Level IX-X.",
-      "link": "https://www.westbengalssc.com/downloads/notice/Notice_RevisedPriliminaryList_IX-X_2ndSLSTAT2025_12_Oct_2026_merged.pdf",
-      "category": "interview",
-      "published": "2026-10-12",
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Substitute vacancy for ARABIC(PG) and SOCIOLOGY(PG) for 1st Phase(Part-III) Counselling to be held on 20.04.26 as per WBBSE letter Admin/2139 Dated 17.04.26 icw 2nd SLST(AT), 2025 for Class Level XI-XII",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_17.04.2026.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Substitute vacancy for Mathematics(PG) for counselling to be held on and from 13.04.26 as per WBBSE letter Admin/2116-B Dated 30.03.26 and Admin/2137 Dated 10.04.26",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_MATHEMATICS_41_30.03.2026_10.04.2026.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter Admin/2116-B Dated 30.03.26",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_GEOGRAPHY_2_27.03.2026_30.04.2026.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter Admin/2132 Dated 07.04.26",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_GEOGRAPHY_30_07.04.2026.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter Admin/2130 Dated 06.04.26",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_GEOGRAPHY_17_06.04.2026.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Substitute vacancy for History(PG) for counselling to be held on and from 06.04.26 as per WBBSE letter Admin/2130 Dated 06.04.26",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_HISTORY_06.04.2026.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Substitute vacancy for Political Science(PG) for counselling to be held on and from 01.04.26 as per WBBSE letter Admin/2116-B Dated 30.03.26",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_POLITICAL_SCIENCE_30.03.2026.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Substitute vacancy in different subjects for counselling to be held on and from 27.03.26 as per WBBSE letter Admin/2114 Dated 25.03.26",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_250326.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Substitute vacancy in different subjects for counselling to be held on and from 25.03.26 as per WBBSE letter Admin/2110-B Dated 24.03.26",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_240326.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Substitute vacancy in different subjects for counselling to be held on and from 24.03.26 as per WBBSE letter 110/Sec/Appt. Cell-B/26 dated 23.03.26",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112%20_SUBSTITUTE_230326.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Notice dated 19.03.2026 regarding Publication of Combined Merit List for 1st Phase(Part-II) Counselling icw 2nd SLST(AT), 2025 for Class Level XI-XII.",
-      "link": "https://www.westbengalssc.com/downloads/notice/Notice%20For%20Downloading%20Intimation%20Letters%20for%20Counselling%20-%20XI-XII%20Phase-1%20Part-II%20Memo%20No%20608%20dt%2019.03.2026.pdf",
-      "category": "result",
-      "published": "2026-03-19",
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Click here to Download Combined Merit List for 1st Phase(Part-II) Counselling icw 2nd SLST(AT), 2025 for Class Level XI-XII.",
-      "link": "https://www.westbengalssc.com/downloads/notice/MeritList_1112_counselling_1P_PARTII.pdf",
-      "category": "result",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Download Intimation Letter for 1st phase (Part II) counselling of 2nd SLST, 2025 (AT), for Class Level XI-XII",
-      "link": "https://www.westbengalssc.com/intimationletter1112/",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Download Intimtion Letter for Verification of Documents (in continuation of our earlier notification vide Memo No : 532/7016/CSSC/ESTT/2026 Dated : 09.03.2026) icw 2nd SLST(AT), 2025 [Class Level - IX-X]",
-      "link": "https://westbengalssc.com/resultVerif0912/search0910/",
-      "category": "interview",
-      "published": "2026-03-09",
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "List of Final Vacancies uploaded on 18.03.2026 for Class level XI-XII (As received from WBBSE) regarding Counselling 1st Phase (Part-II) icw 2nd SLST(AT), 2025",
-      "link": "https://www.westbengalssc.com/downloads/notice/FINAL_VACANCY_DETAILS_1112_p1_part2.pdf",
-      "category": "interview",
-      "published": "2026-03-18",
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Notice dated 18.03.2026 for publication of schedule for 1st phase (Part II) counselling of 2nd SLST, 2025 (AT), for Class Level XI-XII",
-      "link": "https://www.westbengalssc.com/downloads/notice/Notice-dated-18.03.2026-schedule-1st-phase(Part-II)-counselling-2nd-SLST-2025%20(AT)-XI-XII.pdf",
-      "category": "interview",
-      "published": "2026-03-18",
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "REVISED PRELIMINARY INTERVIEW LIST AFTER CATEGORY UPDATION IN COMPLIANCE WITH HON'BLE HIGH COURT IN MAT 2115 OF 2025, AND MAT 2196 OF 2025 UNDER 2ND SLST ASSISTANT TEACHER(CLASS LEVEL - IX-X), 2025",
-      "link": "https://westbengalssc.com/resultVerif0912/search0910/",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Notice dated 09.03.2026 regarding Tentative Schedule for Counselling (XI-XII) and Verifcation/Interview (Classes IX-X) icw 2nd SLST(AT), 2025",
-      "link": "https://www.westbengalssc.com/downloads/notice/ScheduleCounselling_Verification_Interview_2nd%20SLST_AT2025_09_March_2026.pdf",
-      "category": "interview",
-      "published": "2026-03-09",
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Notice dated 17.02.2026 for publication of schedule for 1st phase (Part I) counselling of 2nd SLST, 2025 (AT), for Class Level XI-XII",
-      "link": "https://www.westbengalssc.com/downloads/notice/Notice%20Counselling%20Phase%201%20Part%20I%20in%20cw%202nd%20SLST-AT%202025%20class%20level%20XI-XII-17.02.2026.pdf",
-      "category": "interview",
-      "published": "2026-02-17",
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Notice dated 16.02.2026 for availing Scribe facility to eligible candidates icw 1st SLST (NTS), 2025 for the post of Clerk and Group-D.",
-      "link": "https://www.westbengalssc.com/downloads/notice/Public%20Notice%20-%20Scribe%20Form%20-%201st%20SLST-NTS%202025%20Dated%20-%2017022026.pdf",
-      "category": "recruitment",
-      "published": "2026-02-16",
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Download Scribe Form in c/w 1st SLST(NTS), 2025 for the post of Clerk and Group-D.",
-      "link": "https://www.westbengalssc.com/downloads/notice/Scribe%20Form%20-%20NTS%20-%202025.pdf",
-      "category": "recruitment",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Notice for Publication of Provisional Panel and Waiting List in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII",
-      "link": "https://www.westbengalssc.com/downloads/notice/Notice_21.01.26.pdf",
-      "category": "result",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Provisional Panel in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII",
-      "link": "https://www.westbengalssc.com/downloads/panelnwaitlist/FINAL_PANEL_SLST2_1112_REVISED.pdf",
-      "category": "result",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "List of Candidates who were called for interview cum Lecture Demostration but not Empanelled/Waitlisted due to various reasons in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII",
-      "link": "https://www.westbengalssc.com/downloads/rejectionlist/rejection_list_post_interview_lect%20demo_1112_21.01.2026.pdf",
-      "category": "result",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Schedule for Interview and Lecture Demonstration at the new premises of central commission in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII",
-      "link": "https://www.westbengalssc.com/downloads/notice/INTERVIEW-CUM-LECT-DEMO-CENTRAL-REGION-2ND-SLST(AT)-2025-XI-XII.pdf",
-      "category": "interview",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Click here to view the vacancies of Classes IX - X",
-      "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Assistant%20Teacher(IX-X)%20Category%20wise_13_June_2025.pdf",
-      "category": "recruitment",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
-      "org": "WBSSC",
-      "title": "Click here to view the vacancies of Classes XI- XII",
-      "link": "https://old.westbengalssc.com/sscorg/wbssc/download/notice/Assistant%20Teacher(XI-XII)%20Category%20wise_13_June_2025.pdf",
-      "category": "recruitment",
-      "published": null,
-      "firstSeen": "baseline",
-      "lastSeen": "2026-12-03T18:03:27.969Z"
-    },
-    {
-      "board": "WB",
       "org": "Calcutta HC",
       "title": "GUIDELINES FOR FILING INTERLOCUTORY APPLICATIONS USING E-FILING 3.0",
       "link": "https://calcuttahighcourt.gov.in/Notice-Files/ICT/11138",
@@ -2264,6 +2264,14 @@
     {
       "board": "SSC",
       "tag": "SSC",
+      "title": "SSC CHSL Admit Card 2026 Out: Tier 1 Exam, City Slip",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXzZiSDN4V2hzYk5hQkV4RG84ZlV2WVhjbUJYekpuNGtnUko3eEpZWDNidnZSYzAzMWl3TXRFeS1TY2dneVhBb2o4Z1Y1bXRMN0YxWGxYOGoyQkRQTGR2Z0Z2OVd3X3d6Uy1lNlZZT0VyMUNOMzMwcE9TZ2wtZDk4OU5EVGRuTExRZXVJeVpSRHpFdWxlcWRDMzNhRnNIYVlFWjh6VDRn?oc=5",
+      "source": "jeevanutsahnews.in",
+      "time": 1796289161000
+    },
+    {
+      "board": "SSC",
+      "tag": "SSC",
       "title": "SSC CHSL 2026 Exam Underway: Total Candidates Appearing, Shift Schedule, Exam Dates & Reporting Rules",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPT0U4ajlFemJtYUNwNlZSSE42SzFGeFdjWnM2elU3ZENCaUM0djZfNWVTdjVyUGpnbFJhQjBheTBUZVZVWV83SktWOGdvUVVTTlpCdWdOZVV6eWVyMFNPN0duQ19tNlc2TjJmek0yNjhjRkRBeGJMUDhZRVhLQnJld1J1Wld1eEJmbVFkbDVfOEZDTHhrRDUyYlVSRVdmb2dvWGZJcUkwOGFqODh3YjU4bnBMUUE0dUhWNmtzOEJTS3VoNkNvc2ZLNnNNYW1lVENKNkZHdkZMc0F1UlJUUGfSAeQBQVVfeXFMT3BqZjJpV1E0aHN4WTBZWlBZdkM3dFB6UEFHbHJaS1dlOWwwQ2hVLS1JWG9VejQzVkJCRTEzemZFa1JHUExGNzlyV0h2YnVhTFVHS2NEcHE1aV94MlpoSlhnMVlaMWNlNzFmQ0ZPNVNWbUppM080X0pCX3hJUE5kY1A1WUdXNk9yYW1yREZwR2g5Rks2dHVlZjRXNkRIT2pTLWNDSV9YbzJsMXdBYjIxM2Z3WEtLUGwxUGZFQTBYdTVXaUpJRHFRbHNrTUpnT3J0cWRJNnZFZmFsTDh5SWwzZGt2ZTVm?oc=5",
       "source": "Jagran Josh",
@@ -2281,7 +2289,7 @@
       "board": "SSC",
       "tag": "SSC",
       "title": "SSC CPO Answer Key 2026: Download Tier 1 Response Sheet PDF at ssc.gov.in- Link Active Shortly",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNek1La0Y4UHdreVNDdV9zbmJwU0tudnVmR1N0STZ2Z1dZazE0N0RrRElYT2FqVUdJQWF1dE5Hd09SSXdIUjBBcHhFSzlvTnQ3T0ZDeExFV3lxdHVXNkZEWFNVY0dhRno0U2h5OFRqbUdPSU5oVWp1LUR6YlcyZDhaazhPZ25sM3NrT0tlVzJEd2NVemNQd1RmUzkzOVBrMVJoVDZEVllpVEM4YWJibndtRnA2Wi1KX2N6VHhKamdB0gHEAUFVX3lxTE5TSkVYNk1uNHNXaWxDT1hZcGxlTGFjYXVncGlVM2swSUlleElwRnlaeThQcmpJejV6RUhYdHdLX2FULWh0S2xabmU4R3VrNml0cnpHSUxSTTlzLUo3UkUwWUFmX0VjNXR4bExNY2NwTjNpd2E2MGh2ZGcwS2YtSk5BQ2I0MFVSeVlETGhHLWwwNmNJY1VUVjk1VW1Oak9sQklKNmRkVmFoMGtqeWZaLTFWaVF6Z1l4ZExONWtDOWR1RF9sY2s?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU0pFWDZNbjRzV2lsQ09YWXBsZUxhY2F1Z3BpVTNrMElJZXhJcEZ5Wnk4UHJqSXo1ekVIWHR3S19hVC1odEtsWm5lOEd1azZpdHJ6R0lMUk05cy1KN1JFMFlBZl9FYzV0eGxMTWNjcE4zaXdhNjBodmRnMEtmLUpOQUNiNDBVUnlZRExoRy1sMDZjSWNVVFY5NVVtTmpPbEJJSjZkZFZhaDBranlmWi0xVmlRemdZeGRMTjVrQzlkdURfbGNr0gHEAUFVX3lxTE5TSkVYNk1uNHNXaWxDT1hZcGxlTGFjYXVncGlVM2swSUlleElwRnlaeThQcmpJejV6RUhYdHdLX2FULWh0S2xabmU4R3VrNml0cnpHSUxSTTlzLUo3UkUwWUFmX0VjNXR4bExNY2NwTjNpd2E2MGh2ZGcwS2YtSk5BQ2I0MFVSeVlETGhHLWwwNmNJY1VUVjk1VW1Oak9sQklKNmRkVmFoMGtqeWZaLTFWaVF6Z1l4ZExONWtDOWR1RF9sY2s?oc=5",
       "source": "Jagran Josh",
       "time": 1796264424000
     },
@@ -2303,6 +2311,14 @@
     },
     {
       "board": "WB",
+      "tag": "WB Police",
+      "title": "Kolkata Police Constable Answer Key 2026 Out at prb.wb.gov.in: Download Response Sheet PDF And Raise Objection Link",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOd3ZsSG9ocXpRVmNWelQ0dWN3cmxaZkx5Z0VhYUU0d2Y4STNzWjhzS1l2dEFBQ2QzR2pBclhxZU9tNlpEa0syTHIyRlVkbm1Kd3FJTnpTTlBvaUV5cjBzSTBjUWh0OTRQRW9HRjN4V3JRNjZTZWtxMno0Nm5WNnBjUFM1RHNpb0lCRmxibFNNZm56cmlBZUg4NXdpblZCOWk0LXlBeFBvLVc3dEFPc0JfbjUySGJGcVdua1gtd2NTcTZkNk8zN2YwakdfdXRQUTFpeV94emg4RWJyQ0o4TTZ4ZjB2VzljMVU5cEVTMkEtdELSAfcBQVVfeXFMTk9FdUxFZEt6V08wNlNQaHhhcEFWcW9ISEVPNEw3TVBGOVhqaFBBTlV1aXp3S0Rnak9UV3d1MDMwME1nV3dTR3ZGMEhmUnBwRUU0ZnpyekFOOEcydXdzZnJZdFFuNTV0amd0dVhHaWlkXzJCakZPVjlRRGdVV2EyWE5NVXFNZlZ1TEFZSVFRUkRmTV9xSnBlSS1HYXl3LWlveWxkSE5PMW9fbExRRTROUzMzNE1rbGRDVmR6dDNPRmxUUC14Z25YazJQZlVpQkk2YUtXVUZGNnhCcXY5TTZ6WVR0czM2N1NwS3diOF9nU0ZIQ2EwdXp5QQ?oc=5",
+      "source": "Jagran Josh",
+      "time": 1796195220000
+    },
+    {
+      "board": "WB",
       "tag": "WBPSC",
       "title": "WBPSC Audit And Accounts Service Recruitment 2026 Notification Out For 20 Posts, Apply Online",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOODdSZDBRR2JLd1MzVXE2NXk5WGhGc0pNdWVZa1J6MldfemZPbFViRlMwOC1QeDZWcko1ZnUxbXNMMDRWTTVETXI1RGhBY09kb1lPWkl5NndqMElRTlJhWE02TGJVYkNkUWJGX2VOektyVE5sTFYxX2ItS2tvT1JudHdxVi1uWFNyd0JjZENIX1U?oc=5",
@@ -2318,12 +2334,28 @@
       "time": 1796189280000
     },
     {
+      "board": "WB",
+      "tag": "Calcutta HC",
+      "title": "Abhijit Gangopadhyay Dies at 64: Former Calcutta High Court…",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUU5LV28yMnVObDRMVTJYR0N3cnRRbEU3Xzh0Z1N6RUU2dzNZNUFpeWM4T1dRVTZaejBTNEdubnJXQ1hNZ2VoTVFRZ0FqTmFROFpRQlNwWUM0WnZlVkJYTnZncG1XMVZEN3JIUkdudm1XSmJYVUYxb1owUFN4dHluNg?oc=5",
+      "source": "theopenpress.in",
+      "time": 1796170804000
+    },
+    {
       "board": "SSC",
       "tag": "SSC",
       "title": "SSC CHSL Admit Card 2026 Out: Download Tier 1 Hall Ticket PDF At ssc.gov.in; Direct Link Here",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNejRwbWpPV3lDcUg5YzN1UEVxNmV5NlNMRkVoYnhSUG5oQzNLUWFpdW4zYk5oQUlCSTQ1QVE1WFlvd0pvaTJwYW8zcDNRX3F1dXlGM0t1TXhoWlgtRVAyS2Y3bWY1aWRGLXJoUmZVZnppRDJwQmx4RGhsZG1GTW5EQllJbU94dUE3NkNtTGVwQ2xpR3JwdzdYVTFOeTVCMmRMQk04UDk2ZElKZF9VTjgxQ19HUjZyVzZmSmp0VC1QS2VFRFBDbktFVmFDSnpJNFFsSWYwcl9FeHp5eVgx0gHjAUFVX3lxTE1aX0NIWFFlNzhhVFU2NnhsbmNaYV9mYnVGQl9iWEl1YTBVR1VELUxMVFRCdWNkNU04cXZJY3g2eFVUcFBXS04xVW11VjZIOVJqQlJRZ091bUdIT0dTTDVjX2dlcXFQRmMzNUladTdGbjByVTBYZDBDMm90MzMweWo5emw1M1pmdy1ucl9Pb21KTmk2SmxJWnZKXzc3aVJiTE40LWp2NkxfQVJvZVBkVlRsT2VqSzVQRVhtU3JCTjB2X3AzNUJlQ2g1S1pka3lXWFNFNlM1Q0dDREFyNkM4M1kyQ2Zn?oc=5",
       "source": "The Daily Jagran",
       "time": 1796117236000
+    },
+    {
+      "board": "WB",
+      "tag": "Calcutta HC",
+      "title": "Abhijit Gangopadhyay Education Qualification: Where Did the Former Calcutta High Court Judge Study?",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ0dFV1htVEZfamNZb0RWTnVxdU4wZi1ibEd2cXl0YmxPVE4wcnV5UHpoTm9iVENQUDZiM2EtMzV5WDNSVENDektHNkxJQVdsYVlvMEh0Z3lzUmg3RF9XMDBucC1ndXZUZzFGeTJlSG5NTXNZSzNkZWo5bExSUVpzd3VfTXhrMldxUGJHQnpQTEx5eTBnWEd3ZmluZ3k3VzhCZGhzcThLXzN1ZDRnYWMzb1hISTByRmlGYy0waDE0dWhWbVNYR2V3M1NwVnhsTDBoOGk2SGNQMkJvSmlzbC1XRlZ0UkxfMGRzQUhr0gHyAUFVX3lxTE9PSjQxVU14ZVhrQktIR3l2S2N4WUxWem03VzFZWkg0UVJ2Y2FkRnAyQzFvb1RTY0t0Q0k0NFFpSi1JT2FfUWR2SThEekk2VGVrenJIVmZzWXBTYXhTLVZ2UmZMVy0xNWxOQ09WV3pBaXJNTnZQVVNSaGE3Y01jLTBKQ09vbWptT0h1VEVoRWlhcWJIZ2hkc25wZG1felFxZU5vYzhkOFpjb21MS0xzWkFKcTNtWHExZ0VTOEwzdllnN3llalBkTHhtSzZpZTJVTE5mdGdIWE9aMW5SR1pVRHNuc09BUGYwbEw3MlRoSVdEd2h3?oc=5",
+      "source": "Jagran Josh",
+      "time": 1796109483000
     },
     {
       "board": "SSC",
@@ -2334,12 +2366,52 @@
       "time": 1796105388000
     },
     {
+      "board": "WB",
+      "tag": "WBPSC",
+      "title": "WBPSC Veterinary Officer Syllabus 2026 and Exam Pattern - Download PDF",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXlwenoyOUJQWVIxTXMtZXBEZXBkLWVkc3ladTRyT2dYQlcwUjJndXRvVjFjN3puRHRTa0hYX0xITmNuV0V5ZUtOSEVJU29BZjRScjAyblgzbDFUdV81X3lKRkJTT3hzX3JaWVltUURzR0gtb1gtaWtvMUdCMWJqaUFqY2JPb090WGRHNWprZS12QkprYXJudUthdmw?oc=5",
+      "source": "FreeJobAlert.Com",
+      "time": 1796104698000
+    },
+    {
       "board": "SSC",
       "tag": "SSC",
       "title": "SSC CHSL Tier 1 Admit Card 2026 OUT: Download Hall Ticket PDF at ssc.gov.in, Link Active",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVEItYlgtOW5DNnVSQkdwelpza3AyRVNhSUh5LVBTamc1cnFXeWEzM25rOXI1YXFxX3ZQeF9JOE9RQzdBeUx6N0VvMjM5akRiVEoyT0VBNC12cktJN3I1REdXVks2REd3OTBNaWxTNzM2UlhVVEE2cjRCT2xQRmRheGd3Vlh0djdHbHpiWms2S2UwN2FjclFLa2ZkcDh6MFNmQU1lUE5fdTk3ZlZqQUptTEhZcTB2TXJtQWYtdXJBaGlFWmJTY3BZYTktTFNERDVKc255NVkyem9oeUZwdGR1Tm53?oc=5",
       "source": "Education Times",
       "time": 1796103600000
+    },
+    {
+      "board": "WB",
+      "tag": "Calcutta HC",
+      "title": "Bengal BJP MP and Former Calcutta High Court Judge Abhijit Gangopadhyay Dies at 64 After Collapsing in Parliament; PM Modi, Suvendu Adhikari Condole",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaFowNm5hZHZFMzBvNjZiVlE3Sm9EZFo1d2ltN2FJczM4RXAwSnJQakVPUUY4Qk01cFF3Mi1IX3BqMjI1ZjVieUtRVWR6UFBNek9IQk8zSkZDalpwWGNwZmk4aThadXBaYTNHNDlvdGRfbHYyNGlPU1MtRHpWamszakNZZmlELUJ1Rmp2NEVPR3NJYkRHNjh1bFZtZG9zcXdkVjQ4TW1JdlMtb0JoZFlkMEgyZ1c3cXZXNGZBZzlPVU4yVzRkSXQxWFZ3dE93dDFOTnhydjQ0TmY5elhLdng1N3dFLTNtNTFLdk1lalVTQ0JCaXhlZkpmVjhWUkp2cy10?oc=5",
+      "source": "Pragativadi",
+      "time": 1796100012000
+    },
+    {
+      "board": "WB",
+      "tag": "Calcutta HC",
+      "title": "BJP MP and Former Calcutta High Court Judge Abhijit Gangopadhyay Dies at 64",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOV82cHgxcXJFSjlidXBCaHVlbnJoRmh2TU5lemF1S21RQXlnMTlKQVJ6bmh6ZkJ0bmxWUXNmSUdnMWZLYms4ZjNDNW9VdGI2MXFkNTZ5TmtXY2NsRUFQSzB6N1dPV1ZwZ2RMRTVYYVFOQlVhRkllcXB3QmxYWGVzVnBCaDctX3FJTDdMYVVRa243dFhCVTY3MjdHQWFjOFpucjJoM05TaU1kVF9WcVhj?oc=5",
+      "source": "Business Upturn",
+      "time": 1796098654000
+    },
+    {
+      "board": "WB",
+      "tag": "Calcutta HC",
+      "title": "Abhijit Gangopadhyay Dies at 64: BJP MP and Former Calcutta High Court Judge Passes Away in Delhi",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQU5jbDJDaUFxTF9fMGUzclU5TFlwRlJJWU9DRlBkTk5USjA3dFBuYzN3MU5oR25hNFZ5WnhVbk1EbGI2LWs3NHRscmZJX0VJYVNUU1FIWE14STNYZ3lLZFZHN0tERG9VeURHT01nTHVxdTlQYUUxREtxeEFhcVFpUkdLYTE1ZVlyT1J3?oc=5",
+      "source": "theopenpress.in",
+      "time": 1796094720000
+    },
+    {
+      "board": "WB",
+      "tag": "Calcutta HC",
+      "title": "Former Calcutta High Court judge and BJP MP Abhijit Gangopadhyay dies at 64",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRENEQWtfbHNlRXVBamNUQ1ZpOHhuX0ExM0F5RlN5NGxrb2dZTkdhczRrMkhZQWU0SFBFc2tWRkJMeWJCMFdIOGtzeWRRdWxUcW9FcG5wQl9DVE1IQy1xbGpsZmsyZG9lRjloS1BiS1otVl8zNW9EVkNIc1g5YzJuOV9mVFBzMVFPTGxacFk2TXdnZDd0MmhlZWJOcE5aNGZZYWZpeXlmOGNENU03Y2JDOE55VEtlNXhuZ1FzOE5KOWVMMk1QeGM5SkZkcFPSAdIBQVVfeXFMTmdMVnpjQUtBSDlqLWwxVWlueE1ETUh3elJ1WmJueFZ4VklFX0RFd280SjNMdUZodG5YdDBPZ0V4TE5GSm9tUjYwamFINW5kOUZ1Rk12OFByc05velMwNFVuWHZhWDN4WGZVd1RRN3hzMWpEakR3Ulk0dlRHbWs0a1RaOEYxZ1dJMEdnbVRrS1loVlR2OXZyVS1WRzNVMnY3dGZvUjRnS2hiZXFaYWhyOHhDVkxYLUo4RmdTaWJaVW1KaFllZ2Y2dTh3TGN1SG53bkxn?oc=5",
+      "source": "Moneycontrol.com",
+      "time": 1796092201000
     },
     {
       "board": "SSC",
@@ -2416,8 +2488,16 @@
     {
       "board": "SSC",
       "tag": "SSC",
+      "title": "SSC Junior Engineer Recruitment 2026: 1,748 Posts, Apply by September 22",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3ZFYmNuMWUyRU9DcW9zalB1V0lqZy1CR1dGRHFycUZ5T0JqQldYTU03dG1Ndjg0VnF2eFV1bXJxTjNmMXp2Q1RHdHBMWEJ1ODVDSUFSRGsydlNINS1Xc3hDbERPVm90QlJpZlNRSDdtd3FTWGxuNHd5TEtFWlJjSWZKNnotQmNFLVZaSjZpYXBlclNrS2FuZzUzd19RQQ?oc=5",
+      "source": "PW",
+      "time": 1796025600000
+    },
+    {
+      "board": "SSC",
+      "tag": "SSC",
       "title": "SSC MTS Havaldar Final Vacancy 2026 (OUT): Check Category-Wise Vacancy Details at ssc.gov.in",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd3pzOEJuQnRhaEdQbFd4UlFqLTQ3TGd3TXRUQUd3ZzJiV21zYWpXeVRCSldXMW85SXlDWWhCcktzM2wteWNkM1ZLU0hiZjluTXJ3Qnd3OHA5MF9ycThBOEk2Q2RHUXlyWjJhQWJST2tGekN5dFpfU0ZOTlVqVXdUQklDbWl0VjVxU1BaX3ZjeEp5TU9UWGc2TG5zYkplU0FRcFZ1cXBidnViV3JWbTdEekhWMXpPX2xRVFdzc3QtWW44ejFzYzV5YkQ0UlIyWENPVVJzaXZKczdPSmtJNG01VDFDb3hXcXhL0gHvAUFVX3lxTFBqRW9iZERydmFqWjlFazQxdVpwNHVoMGxnZml3bzYzbENGX3czZy1HenBWMlc1RVRSNlF4MmI4bkY4ME94YzhpS0ctcHhma2tudW5VUFdaSHVPbGpkRl92RHpCTVloSWd3Nl9KNXQ3Y1FHYWxOT0JQVFVCTmx6eUxOLWNjZVlWYk5qT0NLUFRHcU5nTEFyUUVWY2ZrQXNGVDJYQUdXX1hSWlFXT0RoNTFyNDJrazY1dGcwNGRtRS1Sb29lTGJvUGNoUUlQdkk1SW9UMzg5NU9hUks3TkpBeEtQODRQQi1YUkJaY0VjOVZj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQakVvYmREcnZhalo5RWs0MXVacDR1aDBsZ2Zpd282M2xDRl93M2ctR3pwVjJXNUVUUjZReDJiOG5GODBPeGM4aUtHLXB4ZmtrbnVuVVBXWkh1T2xqZEZfdkR6Qk1ZaElndzZfSjV0N2NRR2FsTk9CUFRVQk5senlMTi1jY2VZVmJOak9DS1BUR3FOZ0xBclFFVmNma0FzRlQyWEFHV19YUlpRV09EaDUxcjQya2s2NXRnMDRkbUUtUm9vZUxib1BjaFFJUHZJNUlvVDM4OTVPYVJLN05KQXhLUDg0UEItWFJCWmNFYzlWY9IB7wFBVV95cUxQakVvYmREcnZhalo5RWs0MXVacDR1aDBsZ2Zpd282M2xDRl93M2ctR3pwVjJXNUVUUjZReDJiOG5GODBPeGM4aUtHLXB4ZmtrbnVuVVBXWkh1T2xqZEZfdkR6Qk1ZaElndzZfSjV0N2NRR2FsTk9CUFRVQk5senlMTi1jY2VZVmJOak9DS1BUR3FOZ0xBclFFVmNma0FzRlQyWEFHV19YUlpRV09EaDUxcjQya2s2NXRnMDRkbUUtUm9vZUxib1BjaFFJUHZJNUlvVDM4OTVPYVJLN05KQXhLUDg0UEItWFJCWmNFYzlWYw?oc=5",
       "source": "Jagran Josh",
       "time": 1796021986000
     },
@@ -2448,10 +2528,58 @@
     {
       "board": "SSC",
       "tag": "SSC",
+      "title": "SSC CPO Tier 2 Admit Card 2026 Released at ssc.gov.in; Paper 2 Exam on November 28",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc19PTWxxQ19ocUJWRV9SR0RFLUNYQjJRMjFjbTUwbnhFNk1qNWVWbDQ0NzQzaUFoVWluaTZnd2s3R2FSSDRMY2ppYmFCM2puOTNOa1VuMXpFZDg1LWVLUkJuT21tV1RfSTFpQ0FyV3l1MGdjVFBsdmQwSWxLektZT3hQQTk4YnAtU3liYkFaVVBBZ0V6d2o2S2NWT1lQdko0a3VSYkNYMDdib2d6X0tQZW9SREJ6V3Q1eHppTHdnaUtfN0tCSmFRUHY4c1Y3UlBFbXZ6RdIB2gFBVV95cUxNZGxobmlnQlBWOVhPOTM0ZHNqM3NHcUNPUkY3eC14bFF3djB2TE9ZdmN4akpuZ01SaGJWY3hmdW9GeXlBaXBuVWFZY1NCRGhGUXlBRm44bGxpWkJhS1FmQ3NJVUo2bVRjZk5xLVBKd0tJVm0zMFZOVUpUdHE1QV9YbEx1c05lVGNVQUloaWRha0pTdmF1X1ZTdzlSN0FoSHV2Vkc1d0FRb1VHeUJXU0hPZGVQYXNaNEhWQ1p5dXFST1dsc2YxLVdIVXVlWFFTY1RQdmVORXZraU9Bdw?oc=5",
+      "source": "Telegraph India",
+      "time": 1795852800000
+    },
+    {
+      "board": "SSC",
+      "tag": "SSC",
+      "title": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket for Re-Exam",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DNEpvbmREUGRKS2ZVNUlaZWU1cnBNZFB2TWhEbjYxbF81Sk8xS3BWa2l5VlVoX0Q1RF9rTzl5OUFRQnhLU2ViclpWUnNOeWVGUWNEV1l3Mnd4SHZHcWdlbGNaTWlyeldHWGtxRHRnOA?oc=5",
+      "source": "Adda247",
+      "time": 1795852800000
+    },
+    {
+      "board": "SSC",
+      "tag": "SSC",
       "title": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Location",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM1pnRE44Z0VJcWw1ODVnVU5Cc3FRbkpVaFJvTElIUUpzQTlnb0RGc29pZWwzOGhKSkVDeGlEamQ3cVV2ZXJsX0d4WnhmYXRKd0F3MHVINjFTc3d5elZlUHpzeXVKU1lEYnh1MXVERy1HVEZ3bFhMZFpoSFhmREtGc3NR?oc=5",
       "source": "Adda247",
       "time": 1795852800000
+    },
+    {
+      "board": "SSC",
+      "tag": "SSC",
+      "title": "SSC CPO Exam Cancelled 2026 for 26th Nov 1st Shift, Know the reason behind this",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMW5QcnpEWF94X1AxQ3ppY2Z5VmdRZ2N4VUV6NDIwd1JuNmhhUV9MRlpQbjh6OXlEb1FRVmlkTmVhVm5xMGNBNDlsQTdiN1N0ZC1MR0U5c2dfWDNTWVBOZXF0QTZfOFVNUXZVR18yQQ?oc=5",
+      "source": "Adda247",
+      "time": 1795792657000
+    },
+    {
+      "board": "WB",
+      "tag": "WBPSC",
+      "title": "WBPSC Clerkship Exam Date 2026 Out at psc.wb.gov.in, Check Exam Schedule & Admit Card Dates",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T2tlUHJEa3JHZXZkUW55dUllVlg1a29wXzdyUG43N2E3dzdzVzZ0aG1xOUZpQ2xTd2g5N1FnX1hjc25tamltVUF0MkNrYW1xWUxTamd1VFN0eW9iM1htUnlxaEZTVy1abVFOYVY5M1VGNE96NTFCQlBfTDdzdw?oc=5",
+      "source": "Adda247",
+      "time": 1795680000000
+    },
+    {
+      "board": "SSC",
+      "tag": "SSC",
+      "title": "SSC CPO Tier 2 admit card 2026 released at ssc.gov.in: Direct link to download hall ticket here",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQ1FDSGsyby0xWVJRelRPcjJhZkVwdl8wa3Uzcm0wTmZQLUN5Y2VFR3VJUVYzUzN4RmVxXy1EaDZOamo1Sy1SUXduaGpoX3FXbDBCSlh1X0twRmVzZ084UFhUNmQ4MG5aVjB4S2tBTmt0Ymp2OVBxMGs5Vm9MYWp6OUx4czM2LVpZOGZwYk9uaXFfTGJQaHpFeDBtSDNRU3lrbnNUcGtQNlhfRk1VMGFJSmJjWVNMLTAyS3N4cjRXQksyWHVDdmpzdkxsVGprY1M4R1Z5VGgwX295MENDZEFaOGpQWlZLdEJMNEZkZWp1TFdmQUpoMDZFU2xFNUFjaUpF0gGGAkFVX3lxTFA5Q0NWR2I4Q0hsRkg1ajFYUV92OGJ1Y2ZDdU5MRUs5aTZSNjJuc2h3RHNmTER0MC04UXoxdlBLNTV6MFJYemt5LWxkbV83V1JFbFB5dE5fU2pkS2hLYkpOck55bE9Gd1pUaXRqSWZ5WUxXcGtrWjhUMmZPT0gtZzlUS2EydTVfcXhvR0g3SkN3TEZPQWF3cHV3WV9NZ2pXN2dieFdHZ0VkWGxCbWYxMzFaazFIMTlzZThJWGlneGFiZGQycnAydG8yNmVoU1poR182dGxDRkpWWXN2TFBqVEV1c0RTcF9FSEYtMUJGQmNJRV9GX1BBUnNrYjRFem91VTR4VFVxYkE?oc=5",
+      "source": "The Times of India",
+      "time": 1795670820000
+    },
+    {
+      "board": "WB",
+      "tag": "WBPSC",
+      "title": "WBPSC Clerkship Exam Date 2026: Check Part-I Exam Schedule for December 26 and 27",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nSFBjOWpiekpxV2pldTE3TmRtVG5PUk1EMHhqdTczaTNBU0RuYVU2RkFaZEROMmdIeVJSUy1YUFpmcEdTaUNWTmtyeW1kX1VpWVpKOFUxMlNyQjA5VnNVbzY2anktdw?oc=5",
+      "source": "PW",
+      "time": 1795603899000
     },
     {
       "board": "SSC",
@@ -2462,12 +2590,44 @@
       "time": 1795593600000
     },
     {
+      "board": "SSC",
+      "tag": "SSC",
+      "title": "SSC CHSL City Intimation Slip 2026 released at ssc.gov.in, check exam city and download steps",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNclBPai1BRVR3R1ZZNUlRLW9vWnRITHd2N18tNlJ2QVVCQ0gwMjk0TFRZcVoxWGJxaUtCTG5jRGlpdWxVN25HQzFDR1JYSFJKQ3ZXVGVIZkt2NGRnaDZzVVVyaTV3LWMtVUlLSTNnU0wxVGdBaDltVFFpLTAzeS1TV0p0UTliZ0ZrNmpzXzV5N2tMOHVaNklTWFphdGlBZ2VpUWRsUmVuUGxNWXpnRzZWWnRUVHBacHhmM1FWUzR4cGtRcnlUb2tNSWpqNEhKSDRQaU9Jc19RU2RGTlpnZzN2U3FyZm02TnBpTldvQmtHVVJrUk9iSE1GNFluOWN6QdIBgwJBVV95cUxQM0NKSnI5c3NSSlFfT1BEM21JYlNGR0JtX0R1Skd5bmRuMi1HMnZROTRoSl9nMmp2NHI4QTMwb21oS3Z0Tmwwdk9xd0sxRVN1T2FhTE9Day1pMGh1S3FaUzNLV3VTZWp1bE4xQzhKUXdiTGlmNm5oX0RYQk4wcjhXaVRMVmFyRjVMMkw3R3V3MmJQbElPakw5ZjJSU29KM3MxVEFIV1NrTkJaWFR5RFNfSVFUbFFfWVRLcjlzZmR5OU9QYnotT2o1bFcyNWN5b0JKaUJTQ3ZxenZpODVaY0psVGF5QV9SQzlXb0pKZnFadFNrb1NQckwzQktEQm8xd0hXbXZZ?oc=5",
+      "source": "The Times of India",
+      "time": 1795507200000
+    },
+    {
       "board": "WB",
-      "tag": "West Bengal",
+      "tag": "WB Police",
       "title": "West Bengal Government Jobs 2026: Cabinet Approves Recruitment for 10,000+ Vacancies",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXdFOEJCUk44Q0tjR01iQTN1OUlwWmxlM1V6dUlBOTRpdno3ZzJsUks0NVFwV0dSNWhMWTBxaTdVTXlqdDUzT0NPejFuMHF4MURZQXViZWt6NGlpUFpBTjdfM2JSaHY5eHVFVlNDRi1MU0tqZ1VSQ01YRE5OT0hQblprb0cwRWJGT2h5V3NHSG1McEpqVFl0Q0ZDa1lLdHprM2JTc3ZmV2lMZTBGVTh0UjZJVTVzWGNSN1RfbGRNMFQ5QQ?oc=5",
       "source": "Adda247",
       "time": 1795420800000
+    },
+    {
+      "board": "SSC",
+      "tag": "SSC",
+      "title": "SSC CGL Result 2026: Download Tier 1 Exam Merit List PDF at ssc.gov.in- Link Active Here Shortly",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVBLdWRRcEJMc0pOVkRvVUlvWXlhbm1JVFdCSG9HQy1FTlViVjNSeVdwRGZqYVFhX3pfY1R3TWNnSnFXMGpELXpJOFBUbUlhenpZb0hDc2hScjhaWERRWkFJU3FlUlpuaFJTQzd2Mm1qR3ZvRU5temJVMFNibnBlRnFXRnd0WnVTUUpjNlNXbWVsY2NocjZzMDdlbldOeUs3Zl9ZVzNUOE1CVmV2ejFjNGxidGFGNWN0YXfSAcABQVVfeXFMTTJINTVNVE91Q01jQzFrQ1Z0d1BuYjZwemx6UnpQYmYtLW1hUlU1ZUhyQnk3NU5BS2IyUGVuQXl3UjFJTFpLWDNseWxuZV94b1FTbFoxbFprSHFiLVlDWVFHU0lzZm8yeGE3Y2w2MVgyMGRUTVJkRDk2S210amdET1JPOFJDSGpXMkVlVWlpSnE5V3JKS212NHFHcjlZQlBfQnFBQ3Y0VzQtbllMbjY4VTVVNkxBMW9JQVVUNE9VdHQ1?oc=5",
+      "source": "Jagran Josh",
+      "time": 1795334400000
+    },
+    {
+      "board": "WB",
+      "tag": "WB Police",
+      "title": "Kolkata Police Constable Admit Card 2026 out today at prb.wb.gov.in; check direct link here",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWHZDZDJMTmRhUjJDck54S0dOa0dNRERPWE5NVUFfcG5vaUhjUUZiWUtCMkl2eHViZWV4dVJ5ZVN0bGlEdDc5S1JsbEFTWXZHcUR5MnpONVFBQ1M5WmZzNWZqdUxRZmI3U043bldqb19GT0xfeVZjc3pUN05ITU9MNzVaY2xySmg2ajVmYlVYcEpfRlhJbktxYl85T2ZTNDg1VTBwZlRIQWFweEF6SXhqblpMR3dta0hKeTZ5SVRraF96SXp4MXVwZVZMSVlWTzUxRlRPMlpLU3F0eGFWemlpTjg3cFFLd9IB6wFBVV95cUxOc3Ztenppd2xwcTg5SGhWd1lLYkk1Y3IxUUlnSndxaVlnNUJZRy1zTl9KSDJPSDRHX0J0UGM4Smx5ejgwZVdUQ2tmckVMd0xMUlNMWVdrR2tDMU9mRGVVZEJybEMwVndndmFjSGs4Q19ON2h6R29zV3NUSlFiOWlGMTB2UE9uUWRtaElDdmVRak16aEkzSmRVVVlQbmpnT1FaWmxMSG5oY1RKSlZhSDZ5ZWN1c1ZWMk1OcGh5YlI5U3NpbTMxa2J3VzBqU0hseDkyRjR1NFExODJwSXRaeENTMlFpbzR2bmZNeFQw?oc=5",
+      "source": "Moneycontrol.com",
+      "time": 1795161600000
+    },
+    {
+      "board": "WB",
+      "tag": "WB Police",
+      "title": "Kolkata Police Constable Admit Card 2026 (OUT): Download Hall Ticket PDF at wbpolice.gov.in",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRUVQNl8zSm9oT0o1SkxrRGhGMjc0YktUSHZsMm9VQS1kcjV1SGJUWUpKeHdLZm9ROEswT3NPalM5RU0xWmtoYXlzcHNfTk96R2VnemRrQXNTV2ZRVnRrak9tcWJTNU1paGtoOVZ3N2htYmVJdUM4cDVyNmRIWEFRWTVyRnV0UVRlNnlUclAxemdfNXgtTk5YSHA1ci1DV3Q5dGNRQnRnM1dIakhxV00yNnVqRTZpWmpZVUtvZDZpMklzaXgtV212TmRSLVFvazZGc3Ixb2N2S2Q5ZkVHWTl1akRaellCejJIajFNWFdIUTQxaVRZcGFlcjFPQ29KUS1q0gGHAkFVX3lxTE4zRHUwVW9rZmk1ZVEzTmN0N1E1V2xzb0VxWWU4a05DZHJfMldEalp6Vk1BcWY2QWtBWUQ2Tk5xazVhazN2WmtMV1VwSjBLSkl3ZGtaNU1Id0RRM2FYZWhGcXlfeW91TGpiTU9maG05MUFFUnZtd0NBejUyRlc5dlpORi1PUEJ5b0kzSXZZVkR3d0lGRS1xMElMWkpjTHpLeHkxMWQ0c01uckhIY192UEllcUZRVi00S3BaU19yZzBBc19aVzAwWFlyRk9EUUNtRGJwaFItdWRaVG1rWTFSc0hic0R0VC1pdGVUdjF0WVAwSlJPNjd4WWRpX1BuaG94Y2FabjlEZDJz?oc=5",
+      "source": "Jagran Josh",
+      "time": 1795161600000
     },
     {
       "board": "WB",
@@ -2478,190 +2638,30 @@
       "time": 1795161600000
     },
     {
-      "board": "WB",
-      "tag": "WB Police",
-      "title": "WB Police Basirhat Driver Recruitment 2026 – Apply Offline for 8 Posts",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOGNYU1JpLVh1TmY1RmZCN3pKVVJMTkxZNG9lYjQ1S0JFYVkzZVFOYzZBd3J5aUhKelowRTFBdktpdUJpNktHa2lBZWprUm1nOVFlNk5uZ1FCcEVpdXoyaGJrMXdrdkFQeXBvVVE1SVZlYnpIZmxPUUVRMVF0N0k4VlBMN3ZvVHlJeFNwSnhaM1RPZkZ1dnZUdkZoNzdNc25HMFl2bk9tcUFhd01tbV9ObUZkWlI?oc=5",
-      "source": "FreeJobAlert.Com",
-      "time": 1795075200000
-    },
-    {
-      "board": "WB",
-      "tag": "WBPSC",
-      "title": "WBPSC ICDS Recruitment 2026 Notification Out Soon, ICDS Form Fill Up For 16,000 Various Posts",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tQ0E5dDQtS1dNTWY1TkpxS0RMb0l0QWlMNTJIRGRiRnVHcDZtb0lkRkpsWEhpYkFpMlhjQV9hM29ZTThmZ1pkS2hzM2tRVy1JWXk0SFJxd25jbUxjS3NkZnJzVUpkcTRQNVNZZHM5T2E5a3F2SEFlQTdESQ?oc=5",
-      "source": "Adda247",
-      "time": 1794988800000
-    },
-    {
-      "board": "WB",
-      "tag": "WB Police",
-      "title": "WBP SI Result Out at prb.wb.gov.in, Download Final CCE Cut Off & Merit List PDF",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvOEJYa2RVaXI2MFpfdHBucVpjYnpxa1E3R2ZraUk3TEpMdHd6dC1GSHllTW1Kc0dvVXlCSE4tSVR5a3BRTmEtc0RsRE9ENWhLZ2YyTjNSb3lyZjFqcHZod1d1Q1ZIbHVIUzYwQktR?oc=5",
-      "source": "Adda247",
-      "time": 1794988800000
-    },
-    {
       "board": "SSC",
       "tag": "SSC",
-      "title": "SSC Stenographer Limited Departmental Notification 2026 Out For 320 Posts, Apply Online",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQklHZW9EaDhIVUlmUlQ5Zkx1NXJDbFBodHBUTmhhVlRPdWp3MVBYYmFueDVBTUJCaFBrTkN0WFltTW54bnVtZUstZTZYV1B0YkJyNF9XeXNlb0IwZi1PcXh0dlhuNHpMbDMxdW1DallPbjBKVnZYRXRqalVlcjB4LThOUHFCSk5ENVpuRVNkVVI0RjQ?oc=5",
-      "source": "PW",
-      "time": 1794988800000
-    },
-    {
-      "board": "WB",
-      "tag": "West Bengal",
-      "title": "West Bengal government jobs 2026: No exam fees, two-year age relaxation and Rs 50,000 aid for girl students as CM Suvendu Adhikari targets 1 lakh jobs",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPWC05YVI5SEh3Rl9Vb29UOXZndHAzRy16NWdwcFRzSW5MRGZIZF9SSFY0MFNqZlhxSm9tQmVvbHh6SmdRX1JZREhBY0RnNU5Wek8xTnpobzc1ZTR5TzJyQXpmdDdtSEJGSWcta1l5RWNxNjRZVmFBbXpQS1dha2lJWFQtdzFPRG03eVRtR3hTdExGX0puMTNwbzBkUk5QWmlQdDVzaHhYMjhuajltNXhTVTh0MmZMUTFTb3J6dVREc3BZTzJyM1hBdEpGbWVWSkhSRkIzOVlzUzZ5S19fdkNRZXI3NXlqcXpwRGN1Umt3MERQVUVsWTVNc2FHR3VjVW9sc1Vza3dGNXQ4V3AtaWdiQjdVQUpXZy1scUNqYVFfS1hjb2xaSWVMQjQ1aVZqa3ZlNDdz?oc=5",
-      "source": "Education Times",
-      "time": 1794902400000
-    },
-    {
-      "board": "WB",
-      "tag": "West Bengal",
-      "title": "West Bengal to waive application fees for government job recruitment exams: Suvendu Adhikari announces relief for aspirants",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOVJWYTZRdWdkd29WWEtlV0pEMTNERTZDWDhJRUMwRlV0S3VLVU5NeHpiMVFoaE9jdE9hMkQyQlM2NWFicFZMSGM4WUZqR3lPbjNJbjdvOTR5dGgyRmNiNTdTUHVQaHJpcU8wUENtRDBoQ2lfX3pwMFVwZnU4aDZqQ1ZHLTlIazZGM2VzekNqOXlQWnF3UWcwT09LRzUtM3BsbmpSdFg1bXFoSjVleGxoTG93cXMzQ0dfeW1IWmgtVFJFSlQwQ25uNFh4ckVJOWdiYWg2cDdmNzFaR2lvVEE0MVh2eGlzSG5aajZ0a3JXUG1wZ2pMYUVrS2JiNHpGUlFjcUhneW9TU0VGVjlxUjNldjZn?oc=5",
-      "source": "Education Times",
-      "time": 1794902400000
-    },
-    {
-      "board": "SSC",
-      "tag": "SSC",
-      "title": "SSC Grade C Stenographer LDCE Recruitment 2026: Notification, Vacancies, Eligibility and Apply Online",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nOWVObVBfY0s1bVVOX3llMEhSTDhHQjZwTHpNMVpCanV6M3AzTm1kTy1MMmtCRm93WS1OUng0ZHJWRHVJMDViYnJxOVZKdUZEcnU5UUNWWUp4RWJnZkdfeEF2RmpSNUhOeElmUEhzN201dWdfbnFNYg?oc=5",
-      "source": "Adda247",
-      "time": 1794902400000
-    },
-    {
-      "board": "WB",
-      "tag": "WB Police",
-      "title": "Kolkata Police Recruitment 2026 Notification Out For 5893 Posts, Check Online Apply Date",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzWU9oWlBUeVJOWEdRazE2Wi1CQTg0MGREZ1hENHhEaVlQcnBHcnpCYTRmM0p1eUNFVF9VMDNCcmlvM0k0cXhMOHJxSzBfek9lcENZR3Q4NWFpVU94SHA1TThhQXBBczVLSUFfcEJpamZsSkRGWUxHQkdB?oc=5",
-      "source": "Adda247",
-      "time": 1794297600000
-    },
-    {
-      "board": "WB",
-      "tag": "WB Police",
-      "title": "WB Police New Vacancy 2026 Out: 16,000+ Constable, Fire Operator and Other Posts, Notification Soon",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCT0ZjaTFObE0tNE1SYmlWR1RNM1N4OWh5YzRPTnd2QU9BaVVVNWhSMGVKalh5VkdsQmxCTUZqcV9yX1VTcWlTMm5TQXVUU2h0bW4xMGJSeVpObWJveFkxY1ExSlV5ZkNUdlhLT3ZlTQ?oc=5",
-      "source": "Career Power",
-      "time": 1794124800000
-    },
-    {
-      "board": "WB",
-      "tag": "WB Police",
-      "title": "WB Police Vacancy 2026 Out For 10000+ Constable & Fire Operator Posts, Eligibility, Notification Soon",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhMm5JYmVWX0ZMNUpKYkVnbzMxNGVUMm1UWGxXN29ET1F6d0hEdVRoME0wUmw0dzBjaC1BXzBYcHdMY0Z6TDU3ZnVXVGZlM1RzblhWanpWRzBuYndOQUVRUnpXdVlxa1NnZ3BMNlBzbURPazQ?oc=5",
-      "source": "Adda247",
-      "time": 1794038400000
-    },
-    {
-      "board": "WB",
-      "tag": "WBSSC",
-      "title": "WBSSC Group D Syllabus 2026 and Exam Pattern, Download New Syllabus PDF",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pSUVZVHUzc3luU1RoVEd5U3ZLM19ISDdwZ0k0b2ZYVjZOR0hObVRlTkJVMFVzWWdFYld4bG5Bb01jUGotWks0RnRWRGtXSWFqd3JTV2lTRDRiSjBpVEphREw5VW1mUktzN0FLTHBhbDFudnc?oc=5",
-      "source": "Adda247",
-      "time": 1793952000000
-    },
-    {
-      "board": "WB",
-      "tag": "WBSSC",
-      "title": "WBSSC Group C and D Result 2026 Out - Download Preliminary Interview List PDF",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYjlfbHJZUERUUUh2ejRBSWhSaFNaRlBVXzNlcWhXOXlpTVRZN0ZLeTZzZWVmZmJhLVpBX1ZfT3hOdlk0bG5mYmZHWTNjT0thN3ViVzBmWC13MnpqOWxQYUhpa1NlUFNqOWF3Rlp6Vi1weVR1RXIzYkVqbXVvRWhQVkJuVQ?oc=5",
-      "source": "FreeJobAlert.Com",
-      "time": 1793865600000
-    },
-    {
-      "board": "WB",
-      "tag": "West Bengal",
-      "title": "WBCS Prelims Result 2026 Out at prb.wb.gov.in, Download Cut Off & Prelims Merit List PDF",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZV3JoQ0lqZ1hBd0Y5Z2xUVXo2UDhYdS1tNk5WNldmRlkzNDBrUmpQQ09MUVlKRFBBY00xT3JqTlYxVEFlUUVPUjZYRDlGX25DSXpvNndROF9jRUtkbjNVY1NuR3k3NmhCdl84X1VpNU5mTTQ?oc=5",
-      "source": "Adda247",
-      "time": 1793865600000
-    },
-    {
-      "board": "SSC",
-      "tag": "SSC",
-      "title": "SSC Calendar 2026-27 Out, SSC Recruitment Dates for CGL,CHSL, MTS and GD Exams",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RNlhWaFB4UWVYWnFwOTlCU0dKczYxZHJHMnFEcXZlR3hYTGlqVlVWYkMxNEhJSG91NmxLbU5FNFFncWE2MkRuNFJJREZqV05qaDFxcW5SX2Zqc0VQZDN1bXBR?oc=5",
-      "source": "Adda247",
-      "time": 1793779200000
-    },
-    {
-      "board": "SSC",
-      "tag": "SSC",
-      "title": "SSC CGL Vacancy 2026, Category-Wise Revised Vacancies",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1eGc5M3NHdGJiNEFjZHQ3YXlnSGZ4WDR2WTVqa1BzQXplck9UdV9CZVFhN3VnX05maHgwUkpSY2gxUXNrU1dZS1VuZmtyWFBLdW41aEd0ZEc?oc=5",
-      "source": "PW",
-      "time": 1793779200000
-    },
-    {
-      "board": "SSC",
-      "tag": "SSC",
-      "title": "SSC GD Score Card 2026 Out at ssc.gov.in, Download CBT Marks and Final Answer Key PDF",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1teVVHLV9jQmhDZTdjdnJPdFlLSWQ5eW9VdGJoWC1uYzgwYU0yNVdFbWRTdDFMR0hHakxtZktDLVZvZlJFQ0JCVVpmWnB3RnVERHNKZUtvbUJSSU82YzIzWk5iY05jdnYy?oc=5",
-      "source": "Adda247",
-      "time": 1793779200000
-    },
-    {
-      "board": "SSC",
-      "tag": "SSC",
-      "title": "SSC CGL Post List 2026: All Posts, Post Names & Pay Levels",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yYWhfcWFkUThObkRaOUdoTUswMHZCZ01LRlNyOFRvbnpoVUF6NjdlXzBXU2hhNjV0NnRJU2dEcUVSRXo5Mi1kUTFTWlR5aU1MYkcwSUVnWFVxbEU?oc=5",
-      "source": "PW",
-      "time": 1793779200000
-    },
-    {
-      "board": "WB",
-      "tag": "West Bengal",
-      "title": "West Bengal government notifies jobs for kin of those killed in political violence",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObnN5a1BZTFZuREFjdU1vT2NDY3l5VVBwUGZQVnRtRTg4OTJLNDNDQTJvbTNfWWFhR1I3VDRqUHd6OG1ibnItVWVYSHBHY21sVkp5RkxCcFcwYUVMOWR2S2tFakxXSm9GYV82b1BNVEdSRmM0TTFDWGxZcXA1NmhoY2lYUXk3WHd5UWFMd29vN2kweVYxNnhtRGM5RVg2eW14bjhjWW5BVDB6aXBKZjVjUllXaVBkSE8tbWpJQzNlNlRTVDNXYTMzVEtpekswTHpnZEdqbkEyRk1fZzJlamRjc1FCS3NRV1VI0gHvAUFVX3lxTFA3T3BWZmpoYU5falVyeXNsQklwOXNjQWJjVW0xdXIwR19wbkFZMURtaU9GWHNLSjFTZHAxNWxCd0xTcHF4VEJBSzAtZWVRaGFTMVM3RFlrSGwyczBMZzd1M1FHdkVWc1M3ancxcFE4Ym94bnNrNUkwVjQ5Z1pCOVFvVllBclMtdEhhb1BSamI2bEh5YmN3bzhpMVItVFNHbGhXQ2tzaWh1NEp0NVA5dlN6X0l0RUN1M0dMSWFBWHB0UEVMM0pSS0dHN3lLbzBXVS1JU2lPOVRLMFJfUWRxWWotYm00RjY2RC1qMjhOcWFF?oc=5",
-      "source": "The Hindu",
-      "time": 1793516400000
-    },
-    {
-      "board": "WB",
-      "tag": "West Bengal",
-      "title": "Bengal notifies Grp D job rules for kin of victims of political violence since Jan 2001; family’s monthly",
-      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNSEk5X3Fzd2pJTWN6NmhWSlBkbUhJUWw2clI1RllSWmp0MW9KSWlyUkNKSmFpZkNieGE1Rmp0TTF1UEREN3VDTDdqek1uX0luZi1tUm1DOWhzNTlKZk42Ul9MaE9lRF9qODYtTXN0T2JLQTNfaVgzV0NHOTVXV3NaclMwYjlfWWs2RUJRaXAyYnE5UVg5WWpJblgya3I5ZzN0eURiYXNfS0ZfXy13cl8xWllzMFNTUVBwUHl3XzFwSl82b2pXbkhjNk9qLUd4S3hJUkNnVzZLSVBBYndFdHBmaHUwT1lvWmNwTWlXUHFLV2J1X0d1a052VEZ3aE8wSEtaRTNFd0QxUmxWamZPcXpJQjZNTGsweUgxWVpaUWRrSTZlQ0psc1Y2Sm5nLTRCdWxiMFRaeHZsMFJOc2JOX29idmhhMmJ6T0djaWZobklGRHUyejljcGVFZ1d5M3BaYl9FcVlWN3p5ZE9ldTlaek1FQUtzTzlhQdIB-wJBVV95cUxQclpGWks2YWhRYnJ6MmJzTUhxZHcyYkx4b3ZIYXFxUzNreXBQemZnZlVUc3d6RS0yaWt4U01mdjNvZGhTeGlpRHRjZDVGbktwZkNwVTVBQ3B0UzhkZGtUQWNkUHNKWlAwQjc4NXRhcV9VSGZ2dnNFbXdyb0JlcUVRVkRjRXpxeFptZlo1ZXBlOTFQMko2SUNxWjRodFc1eTluZXJZenlvVHQzMWNnSmJ0WFVNV084c1AzQU5qMzFxSDNJVWwtQkk4TkxMYXdpZXBlTnBNT1NFRUd0dnFBQmFDZTBpemJhQ0g0enpFTm5tY2tUbGZJYnVQYWhTbUtZWVBobHNfaFc5NlQ5amFKSTkxT05QYkE4dS1CcHM1cHZQT3g5eFc2UDNhMW85Q0s5UnhYSmktYU5SOUc4YzM1UDRTbGRuLTc3NFpXM0IzR1hpaVZpY3J6TGxJOEttcTRvRzk4eFpjeFhWNHlYeUt0ZDZzdnExSW16clFDXzJz?oc=5",
+      "title": "SSC JE Answer Key 2026 released at ssc.gov.in, check Paper-I response sheet and objection process",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxON1RhaWJRX0Q5Qm9IODcwVFptYmMwQ0tMZ1lCUUxoemhzM184NUUtTTE3U1lOU19SUnluZTl6blFZNll5c2txZnRLdWVvTGEtUmJjdTktSTRqODRlVzQwcXJLN3MtRk93UGEtaFpjVEZpekpTMlc4U25FUkpYcjNVRjMxbUt6VWVKV3h2U096SzRJejJLTmJETXpUbjdoWmF0MHpMRkpUSkljYkx0YmF0amhZdW5sV2JwSl8tNG9pM0R2aFVYRXVuc2c1OThEM0hsU0toQngzVlpTZWpLUU1feW9OSUxvbjg2aXV1V3k5RUdYeVJQRGl3TW52YkdwMVJMWExn0gGIAkFVX3lxTE0yTlFKakRsekZ3cWhYVmJaOEc1WkhnekRpdFk2UjNfOXNWSXJ0WGViTjA2aDF4bm9UNWRDYWJKR25tM2FXcEgxbEs0eUVWaVhsQkRxU0tGcHVaSDZheklXTWFkQWdpcVdTMTFES3dsSE9GZlZieEl5ekhGRGxxZDhmOGJHR3pHaFdPSkVMWDAzSFFJbXN5UW4zMHlZWm1pTXZlYmJJTWd5MEswTG5nMk9xMkJRWmtaVmFZTFpHRGhLQjF2ZzFlbXY5SEZJSlA3QU1qTjZXak96N1lmWWs5aE8tUU42TzczWlRueGVLNDdtQ3BiWkhYVU1NWjJ4X1JfeHlNd1B2WHo4RA?oc=5",
       "source": "The Times of India",
-      "time": 1793516400000
+      "time": 1795161600000
     },
     {
-      "board": "WB",
-      "tag": "WBSSC",
-      "title": "WBSSC Group C and D Result 2026: Direct Link, Merit List",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DUXhHYWhhN1gyQmppcmR5dDdtc2h6T1hJaThoZ2dpdGc3LWF4SEZjdlhFd2J4LTRuMUhoVnFkZ3N1OV9Oem1uMGdCY1JGV2N6WjhqZk5tUU02S0R0WXAtV3dZaHMyZWRnTzFyWVVwTXF4UTg?oc=5",
+      "board": "SSC",
+      "tag": "SSC",
+      "title": "SSC JE Result 2026 Expected Soon: Paper 1 Result Date, Merit List PDF, Cut Off and Latest Updates",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12MVY3dVRORTZKNlZhMnRORjJqZlNrSzdfUHRtcmpiZzhlR0syNDNPUVhNdVg2QnZaSGxKWHdyNFJXMnMtUjZiUHR3eVROLVpuOEVJVy16UnM0SmN0?oc=5",
       "source": "PW",
-      "time": 1793343600000
-    },
-    {
-      "board": "WB",
-      "tag": "WB Police",
-      "title": "Kolkata Police Constable Final Exam Date 2026 Announced by WBPRB - Check Timings, Pattern",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQanlYUEpoMWhoR2hfZkx4YUdwM19VZElXM3doaVVJNVEtQ1puSGI1NXNEZllpMHhlWS1jT2w1T1kwNm94eG1Kb2JiUUZaZHNlRXVRMjJvcDZaM3J2eVVlbjlrS2hTNUxNN0FNR1h1MzdyUVhUcFZ5ZU1UdEVtRWwtTHhTN3o2MVNrQk9wZEFnc1BQaFlsdTdZUEl3bnZLaHJ3ZGROSWpteDZnTzFJVGJjN25WMmRhMDZkWWhZTVdhTjFUaDlacGFUUVBJdm5xZFp5dXlXT2F30gHbAUFVX3lxTE1ib2ZGbUJGLWV5VXdtMkhWdThBNktySXAzYXhIb3V6ZjBUX1RPaVA1OFZHeFppWWlSbkVza0pVdzlEYVA2YnVldTJ6TEtGRy1zVHBIcU56NHYwOURPT2NfcTJGckM0QW9mSEhKNDlydFQ5U0ZFVjhJOFVZOV80MDdyN1QwLUVldDN3bkFBekhUM21jQ0JtU3NXOWd4R2dnUWg5bWlyUDFLTHNmcXZrTW1hMTRLOFNucDBGUVB5WTlfRDF3RUg1UEJOMENXa3p1cXplTFA5cHdOQ1NVRQ?oc=5",
-      "source": "Telegraph India",
-      "time": 1793343600000
-    },
-    {
-      "board": "WB",
-      "tag": "WB Police",
-      "title": "Kolkata Police Constables exam date 2026: Written examination on November 29, check details here",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOC1meFVJRVZnTGpzZ3FhaHhLRzZwRnVPdUlaMnl6OUVNb2hxTlEtcjVnRkFuSjlNcjYwTU9FVUJ4NnVUYVN1OVF4MmF1UnJXdXR1U2IwSEpuM29aSUVNVkNTNHVyb1FNbGgxOElfLTdUcVRZMmd0T3hoX2s2VWQwVG1pSjMydU5SODVCN1pHa09nWFdtLWUyTk1XeWVGSkpwcGRMZ0kwNEE2NVctWldzM3oxaUJrV1A1U0xKTXYwOElaakZ1Y2psNUl4RHpid3NLOTcwNnpfMnM2aXRnTlpYMg?oc=5",
-      "source": "India Today",
-      "time": 1793343600000
+      "time": 1795161600000
     }
   ],
   "sources": [
-    "✔ WBPSC          0 notices  https://psc.wb.gov.in/whats_new.jsp",
-    "✔ WBPSC          0 notices  https://psc.wb.gov.in/advertisement.jsp",
-    "✔ WBPSC        182 notices  https://psc.wb.gov.in/",
-    "✔ WBPRB          5 notices  https://prb.wb.gov.in/",
+    "✖ WBPSC        failed (timeout)  https://psc.wb.gov.in/whats_new.jsp",
+    "✖ WBPSC        failed (timeout)  https://psc.wb.gov.in/advertisement.jsp",
+    "✖ WBPSC        failed (timeout)  https://psc.wb.gov.in/",
+    "✖ WBPRB        failed (timeout)  https://prb.wb.gov.in/",
     "✔ WBSSC         39 notices  https://www.westbengalssc.com/",
     "✖ WBHRB        failed (HTTP 526)  https://www.wbhrb.in/",
-    "✔ Calcutta HC    9 notices  https://www.calcuttahighcourt.gov.in/",
+    "✖ Calcutta HC  failed (timeout)  https://www.calcuttahighcourt.gov.in/",
     "✔ SSC            0 notices  https://ssc.gov.in/"
   ]
 }
